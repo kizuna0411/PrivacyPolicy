@@ -1,1 +1,331 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TabiPlot | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>TabiPlot</h1><p>最終更新日：2026年7月31日</p><h2>取得・利用する情報</h2><p>メールアドレス等の認証情報、旅行計画・場所・同行者等の入力内容、位置情報、写真、連絡先（招待・選択時）、端末情報を、同期、地図、旅程作成、共有、広告、分析のために扱います。位置、写真、連絡先は許可時のみ利用します。</p><h2>外部サービス・削除</h2><p>Firebase Authentication／Firestore／Functions／Storage／Analytics／App Check、Google AdMob、Google Maps等を利用します。アカウントとクラウドデータの削除、開示等は <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TabiPlot 旅のしおり作成・旅行計画（iOS）のプライバシーポリシーです。">
+  <title>TabiPlot | プライバシーポリシー</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>TabiPlot プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年3月10日　最終改定日：2026年12月14日</p>
+    <p>TabiPlot（App Store 表示名「TabiPlot 旅のしおり作成・旅行計画」）は、kizuna yoshihara（以下「開発者」）が提供する iOS 向けの旅行計画アプリです。本ポリシーは、本アプリで扱う情報の内容、利用目的、外部サービスへの送信、削除・開示等の請求について説明します。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#collect">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#external">外部送信・第三者サービス</a></li>
+        <li><a href="#transfer">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#ads">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#disclosure">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">ポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本ポリシーは、iOS アプリ「TabiPlot 旅のしおり作成・旅行計画」（以下「本アプリ」）に適用します。</p>
+      <p>本アプリは、旅行の予定・チェックリスト・写真を作成し、端末内に保存する機能を中心とし、利用者が選んだ旅行を家族や友人と共有して共同編集する機能（Firebase を利用）を備えます。</p>
+      <p>1.3.0 より前の旧バージョン（React Native 版）をお使いの場合は、本ポリシーに記載のない情報（位置情報など）を扱っていた可能性があります。旧バージョンを利用中の方は、1.3.0 以降へ更新してください。</p>
+      <p>事業者：kizuna yoshihara</p>
+    </section>
+
+    <section id="collect">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリが扱う情報は次のとおりです。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">具体的な項目</th>
+              <th scope="col">取得方法・タイミング</th>
+              <th scope="col">保存場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>旅行の入力内容</td>
+              <td>旅行名、行き先、住所、予算、メモ、出発日・終了日、カバー画像</td>
+              <td>利用者が入力・選択したとき</td>
+              <td>端末内。共有した旅行は後述のクラウドにも保存</td>
+            </tr>
+            <tr>
+              <td>予定・チェックリストの入力内容</td>
+              <td>予定名、場所、住所、出発地・到着地、説明、メモ、費用、カテゴリ、交通手段、予定の画像、チェック項目</td>
+              <td>利用者が入力・選択したとき</td>
+              <td>端末内。共有した旅行は後述のクラウドにも保存</td>
+            </tr>
+            <tr>
+              <td>場所の座標</td>
+              <td>利用者が検索・指定した場所の緯度・経度</td>
+              <td>地図で場所を検索・指定したとき（端末の現在地は取得しません）</td>
+              <td>端末内。共有した旅行は後述のクラウドにも保存</td>
+            </tr>
+            <tr>
+              <td>写真</td>
+              <td>利用者が iOS の写真選択画面で選んだ画像</td>
+              <td>利用者が選択したとき（フォトライブラリ全体にはアクセスしません）</td>
+              <td>端末内。共有した旅行の画像はクラウド（Firebase Storage）にも保存</td>
+            </tr>
+            <tr>
+              <td>共有時の表示名</td>
+              <td>利用者が入力した名前（1〜40文字。本名である必要はありません）</td>
+              <td>旅行を共有、または招待を受けて参加するとき</td>
+              <td>クラウド（Cloud Firestore）。同じ旅行の参加者に表示されます</td>
+            </tr>
+            <tr>
+              <td>共有の参加情報</td>
+              <td>匿名のユーザーID、権限（閲覧のみ／共同編集）、参加日時、招待の発行者と有効期限</td>
+              <td>共有の開始・招待の発行・参加のとき</td>
+              <td>クラウド（Firebase Authentication、Cloud Firestore）</td>
+            </tr>
+            <tr>
+              <td>検索・天気の問い合わせ</td>
+              <td>地名の検索文字列、天気を取得する地点の座標</td>
+              <td>地名の検索・天気の表示のとき</td>
+              <td>Apple のサービスへ送信されます。天気の結果は端末内に 30 分間キャッシュします</td>
+            </tr>
+            <tr>
+              <td>利用状況</td>
+              <td>画面の表示や主要な操作（ホームの表示、旅行の作成・表示・複製、PDF・画像の書き出し開始）の発生。入力内容は含みません</td>
+              <td>利用状況の計測がオンのとき送信</td>
+              <td>Google（Firebase Analytics）</td>
+            </tr>
+            <tr>
+              <td>端末・通信に伴う情報</td>
+              <td>端末の機種・OS、アプリのバージョン、言語・地域設定、IP アドレス、Firebase のインスタンス ID 等の識別子</td>
+              <td>通信時に各サービスが取得</td>
+              <td>各サービス事業者</td>
+            </tr>
+            <tr>
+              <td>端末の正当性確認</td>
+              <td>Apple App Attest による端末確認の結果</td>
+              <td>共有機能の通信時</td>
+              <td>Firebase App Check（Google）</td>
+            </tr>
+            <tr>
+              <td>広告関連</td>
+              <td>広告識別子（IDFA）、広告の表示・反応に関する情報</td>
+              <td>広告の表示時。IDFA は iOS の「トラッキング」で許可された場合にのみ利用されます</td>
+              <td>Google AdMob（Google）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>本アプリは、氏名・電話番号・住所・クレジットカード情報・端末の現在地・連絡先・カメラ映像・健康情報を取得しません。共有時の表示名は利用者が任意に入力する名前です。</p>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <p>取得した情報は、次の目的にのみ利用します。</p>
+      <ul>
+        <li>旅行・予定・チェックリスト・写真の作成、閲覧、編集、端末内での保存</li>
+        <li>地図の表示、場所の検索、目的地へのルート案内（Apple マップ・Google マップの起動）</li>
+        <li>天気予報の表示</li>
+        <li>旅行の共有、招待リンク・招待コードの発行と参加、共同編集内容の同期</li>
+        <li>PDF・画像の書き出し</li>
+        <li>不正利用の防止、不具合の調査、機能改善（利用状況の計測をオンにしている場合）</li>
+        <li>広告の表示（広告の最適化をオンにしている場合。iOS のトラッキングを許可した場合は関連性の高い広告）</li>
+        <li>お問い合わせへの対応</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <p>本アプリは、位置情報、連絡先、カメラ、マイク、通知、Face ID などの権限を要求しません。要求する可能性がある権限は次のとおりです。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">権限</th>
+              <th scope="col">使う場面</th>
+              <th scope="col">許可しない場合の挙動</th>
+              <th scope="col">撤回の方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>写真（選択画面）</td>
+              <td>カバー画像や予定の画像を選ぶとき。iOS の写真選択画面で利用者が選んだ画像のみ受け取ります</td>
+              <td>画像を付けられないだけで、他の機能は利用できます</td>
+              <td>権限の要求はありません（選択画面を閉じれば終了します）</td>
+            </tr>
+            <tr>
+              <td>トラッキング（App Tracking Transparency）</td>
+              <td>広告をパーソナライズするかどうかを選ぶとき。アプリの起動後に iOS の確認画面が表示されます</td>
+              <td>拒否した場合、広告は関連性に基づいて表示されません（非パーソナライズ広告）。IDFA は利用しません</td>
+              <td>iOS の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」でいつでも変更できます</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <p><strong>端末内に保存するもの：</strong>旅行・予定・チェックリスト・写真・天気のキャッシュ・設定（表示言語、テーマ、同意設定等）。これらは開発者のサーバーへ送信されません。</p>
+      <p><strong>クラウドに保存するもの：</strong>利用者が共有を開始した旅行の内容（旅行基本情報、予定、チェックリスト、画像）、参加者の表示名と参加情報、招待情報。Google が提供する Firebase（Cloud Firestore、Firebase Storage、Cloud Functions、Firebase Authentication）に保存され、データは米国のリージョンに置かれます。</p>
+      <p>開発者が独自に運用するサーバーはありません。共有していない旅行の情報は、端末の外へ送信されません（広告・分析・地図・天気の送信を除きます）。</p>
+    </section>
+
+    <section id="external">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは次の外部サービスを利用しています。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">送信先事業者・サービス</th>
+              <th scope="col">送信される情報</th>
+              <th scope="col">利用目的</th>
+              <th scope="col">送信先のプライバシーポリシー</th>
+              <th scope="col">オプトアウト・停止方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google LLC（Firebase Authentication）</td>
+              <td>匿名のユーザーID、端末・通信に伴う情報</td>
+              <td>共有時の本人確認</td>
+              <td><a href="https://firebase.google.com/support/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Firebase のプライバシー</a></td>
+              <td>共有機能を使わない（共有しない旅行は送信されません）</td>
+            </tr>
+            <tr>
+              <td>Google LLC（Cloud Firestore、Firebase Storage、Cloud Functions）</td>
+              <td>共有した旅行の内容、画像、表示名、参加情報、招待情報</td>
+              <td>旅行の共有・招待・共同編集</td>
+              <td><a href="https://firebase.google.com/support/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Firebase のプライバシー</a></td>
+              <td>共有を開始しない。共有を開始した旅行の削除は「保存期間・削除」の方法で依頼</td>
+            </tr>
+            <tr>
+              <td>Google LLC（Firebase App Check、Apple App Attest）</td>
+              <td>端末の正当性確認の結果</td>
+              <td>不正利用の防止（共有機能の利用時）</td>
+              <td><a href="https://firebase.google.com/support/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Firebase のプライバシー</a></td>
+              <td>共有機能を使わない</td>
+            </tr>
+            <tr>
+              <td>Google LLC（Firebase Analytics）</td>
+              <td>利用状況の計測イベント（入力内容は含みません）、端末・通信に伴う情報、Firebase のインスタンス ID</td>
+              <td>機能改善のための利用状況の分析</td>
+              <td><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google のプライバシーポリシー</a></td>
+              <td>アプリの「設定」＞「プライバシー」＞「利用状況の計測」をオフにする</td>
+            </tr>
+            <tr>
+              <td>Google LLC（Google AdMob）</td>
+              <td>広告識別子（トラッキングを許可した場合のみ）、広告リクエストに伴う情報、端末・通信に伴う情報、IP アドレス</td>
+              <td>広告の表示。トラッキングを許可した場合は関連性の高い広告の表示</td>
+              <td><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google のプライバシーポリシー</a>／<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">広告での Google のデータ利用</a></td>
+              <td>「設定」＞「プライバシー」＞「広告の最適化」をオフにする（この場合、広告は表示されません）。iOS の「トラッキング」を拒否する</td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（MapKit）</td>
+              <td>地名の検索文字列、場所の座標</td>
+              <td>場所の検索・地図の表示</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple のプライバシーポリシー</a></td>
+              <td>地図・場所検索の機能を使わない</td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（WeatherKit）</td>
+              <td>天気を取得する地点の座標（旅行の行き先から求めた座標。端末の現在地ではありません）</td>
+              <td>天気予報の表示</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple のプライバシーポリシー</a></td>
+              <td>天気の表示を開かない</td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（Apple マップ）／Google LLC（Google マップ）</td>
+              <td>利用者がルート案内を開いたときの目的地の座標（Google マップは、アプリがインストールされていればそのアプリ、なければブラウザで開きます）</td>
+              <td>目的地へのルート案内（利用者の操作時のみ）</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a>／<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google</a></td>
+              <td>ルート案内を開かない</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="transfer">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <p>法令に基づく場合を除き、取得した情報を利用者の同意なく第三者へ提供することはありません。</p>
+      <p>上記の外部サービス事業者は、アプリの機能提供、分析、広告配信のために情報を取り扱います。これらは開発者が委託している事業者、または利用者の操作により情報を送信する先です。</p>
+      <p><strong>外国にある第三者：</strong>上記の Google LLC および Apple Inc. は、主に米国に拠点を置く事業者です。Cloud Firestore、Firebase Storage、Cloud Functions は米国のリージョンを利用します。米国の個人情報保護制度については、<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" target="_blank" rel="noopener noreferrer">個人情報保護委員会の外国制度調査ページ</a>をご覧ください。各事業者の取扱い・安全管理措置は、上記の各プライバシーポリシーに記載されています。</p>
+    </section>
+
+    <section id="ads">
+      <h2>8. トラッキング・広告</h2>
+      <ul>
+        <li>開発者が、他社のアプリや Web サイトをまたいで利用者を追跡することはありません。</li>
+        <li>広告は Google AdMob により表示します。広告の表示は「設定」＞「プライバシー」＞「広告の最適化」で制御でき、オフにすると広告は表示されません。</li>
+        <li>iOS の「トラッキング」の許可を得た場合のみ、広告識別子（IDFA）を用いて関連性の高い広告を表示する場合があります。拒否した場合は、関連性に基づかない広告が表示されます。</li>
+        <li>現在のバージョンでは、欧州経済領域（EEA）・英国等で求められる広告の同意取得フォーム（UMP）は表示していません。</li>
+      </ul>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリに有料機能（アプリ内課金、サブスクリプション）はありません。決済は行わず、購入情報は取得しません。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li><strong>端末内のデータ：</strong>アプリ内で旅行を削除すると、その旅行の予定・チェックリスト・画像も端末から削除されます。アプリを削除すると、端末内のデータも削除されます。Firebase の匿名認証情報は iOS のキーチェーンに残る場合があります。</li>
+        <li><strong>共有した旅行のクラウドデータ：</strong>現在のバージョンでは、アプリ内で旅行を削除してもクラウド上の共有データは自動では削除されません。クラウド上のデータの削除は、下記の連絡先へ旅行の名称と共有した時期をお知らせいただければ対応します。</li>
+        <li><strong>参加の取りやめ：</strong>現在のバージョンには参加を取りやめる機能がありません。削除を希望される場合は下記の連絡先へご連絡ください。</li>
+        <li><strong>招待リンク・招待コード：</strong>発行から 7 日間で無効になります。期限切れの招待情報は定期的に削除します。</li>
+        <li><strong>天気のキャッシュ：</strong>端末内に 30 分間保存し、自動的に破棄されます。</li>
+        <li><strong>外部サービス側の保存：</strong>各事業者の規定に従います。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <p>開発者は個人で本アプリを開発・運営しています。次の措置を講じています。</p>
+      <ul>
+        <li><strong>組織的・人的：</strong>取り扱う情報は、機能の提供に必要な範囲に限ります。</li>
+        <li><strong>技術的：</strong>クラウド上の旅行データは、その旅行の参加者のみが読み書きできるよう Firestore と Storage のセキュリティルールで制限しています。招待トークンは暗号学的に安全な乱数で生成し、データベースには SHA-256 のハッシュのみを保存します。一部の通信では Firebase App Check を用い、正規のアプリからの呼び出しに限定しています。通信は暗号化された経路（HTTPS）を使用します。</li>
+        <li><strong>物理的・外的環境：</strong>データは Google Cloud（米国）上に保存されます。Google および Apple の安全管理措置は、各社のプライバシーポリシーに記載されています。</li>
+      </ul>
+    </section>
+
+    <section id="disclosure">
+      <h2>12. 開示等の請求</h2>
+      <p>利用者は、開発者が保有する個人情報について、利用目的の通知、開示（第三者提供の記録を含む）、訂正・追加・削除、利用停止・消去、第三者提供の停止を請求できます。請求は下記の連絡先へメールでご連絡ください。本人確認のため、請求の内容に応じて、利用している端末や共有した旅行の情報をご提示いただく場合があります。手数料は無料です。</p>
+      <p>端末内にしか保存されていない情報は開発者が保有していないため、アプリ内で確認・削除してください。現在、法令に基づく場合を除き第三者へ提供していないため、第三者提供の停止の対象はありません。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>未成年の方が本アプリを利用する場合は、保護者の同意のもとご利用ください。本アプリは 13 歳未満の方を主な対象としていません。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. ポリシーの変更</h2>
+      <p>本ポリシーは、法令の改正や機能の変更に応じて改定することがあります。改定した場合は、本ページに改定後の内容と最終改定日を掲載します。利用者に重要な影響がある変更は、アプリ内でもお知らせします。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li><strong>事業者名：</strong>kizuna yoshihara</li>
+        <li><strong>住所：</strong>請求があった場合に遅滞なく開示します</li>
+        <li><strong>メールアドレス：</strong><a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+      </ul>
+      <p>本ポリシーに関するお問い合わせ、開示等の請求、苦情は上記の窓口でお受けします。アプリ内の「お問い合わせ」からもご連絡いただけます。</p>
+    </section>
+  </main>
+</body>
+</html>

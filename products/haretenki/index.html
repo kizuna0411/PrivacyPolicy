@@ -1,1 +1,192 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HareTenki | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>HareTenki</h1><p>最終更新日：2026年7月31日</p><h2>取得・利用する情報</h2><p>選択地点・表示設定を端末内で扱い、位置情報は地点表示のため許可時のみ取得します。気象データ・地点情報の取得、分析およびコンテンツ管理にはFirebase Firestore／Analytics、地図表示にはMapKitを利用します。Firebase Analyticsが端末・利用情報を収集する場合があります。</p><h2>お問い合わせ</h2><p>開示等の請求は <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="晴れ日和（HareTenki）のプライバシーポリシーです。">
+  <title>晴れ日和（HareTenki） | プライバシーポリシー</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>晴れ日和（HareTenki） プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年5月14日　最終改定日：2026年12月14日</p>
+    <p>晴れ日和（HareTenki）（App Store 表示名「晴れ日和 - 過去の天気と晴れ率」）（以下「本アプリ」）は、過去の気象統計から指定した地点と日付の晴れやすさを確認するiOSアプリです。本ポリシーは、本アプリにおける情報の取り扱いを説明します。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#collected">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#third-party">外部送信・第三者サービス</a></li>
+        <li><a href="#provision">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#tracking">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#requests">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">ポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本ポリシーは、App Store で配信している「晴れ日和（HareTenki）」（App Store 表示名「晴れ日和 - 過去の天気と晴れ率」、バンドルID com.kizuna0411.HareTenki）に適用します。公開版 1.0.1（2026年7月7日更新）以降を対象とします。</p>
+      <p>対象は iPhone 向けの本アプリです。ウィジェット、拡張機能、Apple Watch 対応などの付随機能はありません。</p>
+      <p>事業者は kizuna yoshihara です。</p>
+    </section>
+
+    <section id="collected">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリは、利用者の氏名や連絡先を取得する機能を持ちません。取得する情報は次のとおりです。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">区分</th><th scope="col">具体的な項目</th><th scope="col">取得方法・タイミング</th><th scope="col">保存場所</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">設定情報</th><td>選択中の地点ID、温度単位（℃／℉）、降水量単位（mm／in）、表示言語、初回案内の完了状態</td><td>利用者が設定画面・地点一覧で操作したときに端末内へ保存</td><td>端末内（アプリの設定領域）</td></tr>
+          <tr><th scope="row">利用状況（Firebase Analytics）</th><td>画面表示、タブ切替、地点の選択、表示形式・単位・言語の変更、評価の依頼、外部リンクを開いた操作（例：プライバシーポリシー、お問い合わせ、データ提供元の表示）</td><td>操作時に自動送信</td><td>Google の分析基盤（Firebase Analytics）</td></tr>
+          <tr><th scope="row">端末・アプリ情報（Firebase Analytics）</th><td>アプリインスタンスID、機種、OSのバージョン、アプリのバージョン、言語設定、国・地域</td><td>Firebase Analytics が自動で取得</td><td>Google の分析基盤（Firebase Analytics）</td></tr>
+          <tr><th scope="row">通信時に届く情報</th><td>IPアドレス</td><td>気象データの取得、地図の表示、分析の送信のための通信時</td><td>各事業者のサーバー（本アプリは保存しません）</td></tr>
+          <tr><th scope="row">お問い合わせ内容</th><td>利用者が入力したお問い合わせ内容、メールアドレス</td><td>利用者が設定画面からお問い合わせフォームを開いて送信したとき</td><td>お問い合わせフォームの提供事業者（Tally）</td></tr>
+        </tbody>
+      </table></div>
+      <p>気象統計データと地点情報は、開発者が管理する Firebase Firestore から読み込みます。利用者の情報を Firestore に書き込むことはありません。</p>
+      <p>次の情報は取得しません。</p>
+      <ul>
+        <li>位置情報（GPS）。地点は利用者が一覧から選ぶ方式で、端末の現在地は使いません</li>
+        <li>氏名、住所、電話番号、写真、連絡先、カレンダー、マイク、カメラの情報</li>
+        <li>広告識別子（IDFA）</li>
+        <li>クレジットカード番号などの決済情報（購入機能がないため）</li>
+        <li>クラッシュ情報（クラッシュレポート機能を組み込んでいないため）</li>
+      </ul>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <ul>
+        <li>指定した地点・日付の過去の気象統計（晴天率、降水量、気温など）の表示</li>
+        <li>設定（地点、単位、言語）の保持と、次回起動時の再現</li>
+        <li>利用状況の分析と、表示や操作の改善</li>
+        <li>通信の確立、不具合の調査、お問い合わせへの対応</li>
+        <li>法令に基づく対応</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <p>本アプリは、位置情報、通知、カメラ、写真、連絡先、カレンダー、マイク、Face ID、トラッキングなど、iOSの権限の許可を求めません。許可の操作が表示されることはありません。</p>
+      <p>App Store のレビュー依頼は、iOS 標準の評価画面です。評価の内容は Apple が扱い、本アプリは受け取りません。</p>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <ul>
+        <li><strong>端末内</strong>：設定情報を保存します。気象データの一部は通信量と表示速度のため端末内にキャッシュされます（Firestore のオフライン保存）。いずれもアプリを削除すると消えます。</li>
+        <li><strong>iCloud</strong>：iCloud および CloudKit は使用しません。</li>
+        <li><strong>開発者のサーバー</strong>：開発者が独自に運用するサーバーへ利用者の情報を送ることはありません。</li>
+        <li><strong>Google（Firebase）・Apple・Tally</strong>：第6条のとおり、各サービスの利用に必要な範囲で情報が送られます。</li>
+      </ul>
+      <p>表示する気象統計は、NASA POWER（米国航空宇宙局の公開気象・日射データ）を元に開発者が作成し、Firestore に保存したものです。本アプリが利用者の情報を NASA に送ることはありません。</p>
+    </section>
+
+    <section id="third-party">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリが利用する外部サービスは次のとおりです。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">送信先（事業者・サービス）</th><th scope="col">送信される情報</th><th scope="col">利用目的</th><th scope="col">送信先のプライバシーポリシー</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Google LLC：Firebase Firestore</th><td>地点ID、日付、表示条件などの問い合わせ内容、IPアドレス</td><td>気象統計データと地点情報の取得</td><td><a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener noreferrer">Firebase のプライバシー</a>／<a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google のプライバシーポリシー</a></td></tr>
+          <tr><th scope="row">Google LLC：Firebase Analytics</th><td>第2条の利用状況、端末・アプリ情報、アプリインスタンスID、IPアドレス</td><td>利用状況の分析と表示・操作の改善</td><td><a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener noreferrer">Firebase のプライバシー</a>／<a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google のプライバシーポリシー</a></td></tr>
+          <tr><th scope="row">Apple Inc.：MapKit</th><td>地図表示に伴う通信（IPアドレスなど）</td><td>地点一覧の地図表示</td><td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">Apple のプライバシー</a></td></tr>
+          <tr><th scope="row">Tally BV：お問い合わせフォーム（Tally）</th><td>利用者が入力したお問い合わせ内容、メールアドレス</td><td>お問い合わせへの回答</td><td><a href="https://tally.so/help/privacy-policy" rel="noopener noreferrer">Tally のプライバシー</a></td></tr>
+        </tbody>
+      </table></div>
+      <p>設定画面の「プライバシーポリシー」「お問い合わせ」「データについて」からは、アプリ内の表示（Safari 相当の画面）で外部のWebページを開きます。開いたページの提供者には、通常のWeb閲覧で送られる情報（IPアドレス、ブラウザ情報など）が届きます。</p>
+      <p><strong>オプトアウト（送信の停止）について</strong></p>
+      <ul>
+        <li>Firebase Analytics による利用状況の分析は、本アプリ内に停止する設定はありません。アプリを削除すると、以後の送信は行われません。</li>
+        <li>Firestore と MapKit による通信は、アプリの利用に必要なものです。停止する場合はアプリの利用をやめてください。</li>
+        <li>広告のパーソナライズ設定、ATT、UMP（同意管理）の設定は、本アプリでは関係しません。</li>
+      </ul>
+    </section>
+
+    <section id="provision">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <p>法令に基づく場合などを除き、取得した情報を同意なく第三者へ提供することはありません。</p>
+      <p>気象統計データの配信と利用状況の分析は、Google が提供する Firebase を利用して行います。これは開発者による委託に当たる処理です。</p>
+      <p>次の事業者は、日本国外（主に米国、欧州）にあるサーバーで情報を扱います。</p>
+      <ul>
+        <li>Google LLC（米国）：Firebase Firestore、Firebase Analytics</li>
+        <li>Apple Inc.（米国）：MapKit</li>
+        <li>Tally BV（ベルギー。サービスは欧州のサーバーで提供されます）：お問い合わせフォーム</li>
+      </ul>
+      <p>各国の個人情報保護制度は、<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">個人情報保護委員会「外国制度調査」</a>をご参照ください。各事業者の安全管理措置は、上の表の各社のプライバシーポリシーに記載のとおりです。</p>
+    </section>
+
+    <section id="tracking">
+      <h2>8. トラッキング・広告</h2>
+      <p>本アプリは、他社のアプリやWebサイトをまたぐトラッキングを行いません。</p>
+      <ul>
+        <li>App Tracking Transparency（ATT）の許可を求めず、広告識別子（IDFA）を取得しません。</li>
+        <li>広告SDKを組み込んでいないため、広告は表示されません。</li>
+        <li>広告の同意管理（UMP、EEA等）の表示はありません。</li>
+      </ul>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリは無料で利用でき、アプリ内課金（サブスクリプション、買い切り商品）はありません。購入状態の確認や復元の機能もありません。そのため、特定商取引法に基づく表記および購入条件は設けていません。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li><strong>端末内のデータ（設定情報、キャッシュ）</strong>：アプリを削除すると消えます。本アプリには個別に削除する機能はありません。iCloud、Keychain にはデータを保存しません。</li>
+        <li><strong>Firebase Analytics の分析データ</strong>：アプリ内に削除機能はありません。保存期間は Google の規定（Firebase 側の設定）に従います。個別の削除は、第12条の請求の窓口で受け付けます。</li>
+        <li><strong>お問い合わせの内容</strong>：Tally のフォームで送信された内容は、Tally の規定に従って保存されます。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <ul>
+        <li><strong>組織的</strong>：開発者1名が、個人情報の取り扱いを管理しています。</li>
+        <li><strong>人的</strong>：開発者本人以外が利用者の情報にアクセスすることはありません。</li>
+        <li><strong>物理的</strong>：開発に使う端末とアカウントは、開発者本人が管理しています。</li>
+        <li><strong>技術的</strong>：Firestore のセキュリティルールで、利用者が公開データを読むことだけを許可し、書き込みは開発者の管理アカウントに限定しています。本アプリは利用者の情報をサーバーに書き込みません。</li>
+        <li><strong>外的環境</strong>：Google、Apple、Tally の各社が提供する安全管理措置に従います。</li>
+      </ul>
+    </section>
+
+    <section id="requests">
+      <h2>12. 開示等の請求</h2>
+      <p>利用者は、開発者が保有する個人情報について、利用目的の通知、開示（第三者提供の記録を含む）、訂正・追加・削除、利用の停止・消去、第三者提供の停止を請求できます。請求は下記の窓口へメールでご連絡ください。本人確認を行ったうえで、遅滞なく対応します。手数料は無料です。</p>
+      <p>端末内にしか保存されていない設定情報は、開発者が保有していません。アプリの設定画面で変更、または本アプリを削除して消去できます。Firebase Analytics の分析データは、個人を特定できない形で保存されているため、開発者は本人を特定できない場合があります。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>未成年者が本アプリを利用する場合は、保護者の同意のもとでご利用ください。本アプリは13歳未満の方を主な対象としていません。13歳未満の方の情報を故意に取得することはありません。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. ポリシーの変更</h2>
+      <p>本ポリシーの内容を変更する場合は、このページに掲載し、最終改定日を更新します。取得する情報や利用目的を大きく変更する場合は、このページでお知らせします。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li>事業者名：kizuna yoshihara</li>
+        <li>住所：請求があった場合に遅滞なく開示します</li>
+        <li>メール：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+        <li>お問い合わせフォーム：<a href="https://tally.so/r/44ALNO" rel="noopener noreferrer">Tally（アプリの設定画面からも開けます）</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

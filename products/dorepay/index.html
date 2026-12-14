@@ -1,1 +1,354 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DorePay | プライバシーポリシー・利用規約・特商法表示</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>DorePay</h1><p>最終更新日：2026年7月31日</p><h2>プライバシーポリシー</h2><p>メールアドレス等のアカウント情報、利用者が入力する家計・カード・決済に関する情報、購入状態、端末・利用・広告・診断情報を、アカウント・家計管理・同期・サポート・不正防止・分析・広告配信のために取り扱います。認証・同期にはFirebaseおよびSupabase、分析にはFirebase Analytics、広告にはGoogle AdMobを利用します。クレジットカード情報は当方で取得せず、App Storeが処理します。広告トラッキングはiOSの許可取得後に限ります。アカウントおよび同期データの削除はアプリ内の削除機能または下記窓口で受け付けます。</p><h2>利用規約・購入条件</h2><p>本アプリのPremiumは、広告非表示等の有料機能を提供する自動更新サブスクリプションです。現行実装の対象商品は月額プラン（<code>com.dorepay.adremoval.monthly</code>）と年額プラン（<code>com.dorepay.adremoval.yearly</code>）です。価格、請求期間および無料試用の有無は、購入前にApp Storeの購入画面に表示します。</p><ul><li>購入代金はApple IDに請求されます。</li><li>サブスクリプションは、現在の期間終了の24時間前までに自動更新を停止しない限り更新されます。</li><li>解約・自動更新停止は、購入後にApp Storeのサブスクリプション管理画面から行えます。</li><li>購入の復元はアプリ内の「購入を復元」から行えます。</li><li>返金はAppleの規約・手続に従います。</li></ul><h2>特定商取引法に基づく表記</h2><table><tr><th>販売事業者</th><td>kizuna yoshihara</td></tr><tr><th>所在地・電話番号</th><td>請求があった場合、遅滞なく開示します。</td></tr><tr><th>販売価格</th><td>App Storeの購入画面に税込で表示します。</td></tr><tr><th>追加負担</th><td>通信料は利用者負担です。</td></tr><tr><th>支払方法・時期</th><td>App Store決済により、購入時および各更新時に請求されます。</td></tr><tr><th>提供時期</th><td>決済完了後、直ちに提供します。</td></tr><tr><th>返品・解約</th><td>デジタルコンテンツのため、購入後の取消し・返金は原則としてAppleの規約に従います。上記の方法で次回更新を停止できます。</td></tr></table><h2>お問い合わせ・権利行使</h2><p>開示、訂正、削除、利用停止、苦情その他のお問い合わせは <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。本人確認後、法令に従い対応します。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DorePay（App Store表示名：DorePay-手持ちクレカの還元率比較・使い分け）のプライバシーポリシー、利用規約・購入条件、特定商取引法に基づく表記です。">
+  <title>DorePay | プライバシーポリシー・利用規約・特商法表示</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>DorePay プライバシーポリシー・利用規約・特定商取引法に基づく表記</h1>
+    <p class="meta">制定日：2026年2月9日　最終改定日：2026年12月14日</p>
+    <p>本ページは、iPhone向けアプリ「DorePay-手持ちクレカの還元率比較・使い分け」（以下「本アプリ」）について、取得する情報、その利用方法、有料機能（Premium）の条件などを説明するものです。事業者は kizuna yoshihara です。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#collected">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#external">外部送信・第三者サービス</a></li>
+        <li><a href="#third-party">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#ads">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金（Premium）</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#rights">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">ポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+        <li><a href="#terms">利用規約・購入条件</a></li>
+        <li><a href="#tokusho">特定商取引法に基づく表記</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本ポリシーは、次のアプリに適用します。</p>
+      <ul>
+        <li>アプリ名：DorePay-手持ちクレカの還元率比較・使い分け（App Store表示名）／DorePay</li>
+        <li>対象：iPhone向けアプリ（バンドルID：com.kizuna0411.DorePay）。ウィジェットや共有拡張など、付随する拡張機能はありません。</li>
+        <li>事業者：kizuna yoshihara</li>
+      </ul>
+      <p>本アプリのアカウント登録機能はありません。メールアドレス、氏名、住所などの登録は求めません。</p>
+    </section>
+
+    <section id="collected">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリが取得する情報は次のとおりです。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">具体的な項目</th>
+              <th scope="col">取得方法・タイミング</th>
+              <th scope="col">保存場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">利用者が入力・選択する情報</th>
+              <td>マイカード（登録したカードの名称・種類）、加入プログラムの選択、カードごとの独自還元率、お気に入りのお店、検索キーワード（検索履歴）、お店の情報修正リクエスト（対象の項目と自由記入欄）</td>
+              <td>画面で入力・選択したとき</td>
+              <td>端末内。修正リクエストは開発者のサーバーへ送信されます。</td>
+            </tr>
+            <tr>
+              <th scope="row">端末の権限で得る情報</th>
+              <td>現在地（位置情報、アプリの使用中のみ）</td>
+              <td>「近くのお店マップ」を利用し、位置情報の許可をしたとき</td>
+              <td>保存しません。近くのお店の検索に使い、検索の中心座標はAppleのMapKitに送信されます（4・6をご覧ください）。</td>
+            </tr>
+            <tr>
+              <th scope="row">通知の情報</th>
+              <td>通知の許可状態、受け取る通知の時間帯（購読するトピック）</td>
+              <td>設定画面で通知をオンにしたとき</td>
+              <td>端末内。通知の配信用トークンはFirebase Cloud Messagingで処理されます。</td>
+            </tr>
+            <tr>
+              <th scope="row">自動的に取得される情報</th>
+              <td>端末の機種・OS・アプリのバージョン・言語、アプリのインスタンスID、IPアドレス、表示した画面名、利用イベント（検索の文字数と件数、お店やカードのIDと名称、提携先リンクを開いた際のホスト名、通知・マップの操作など）、広告の読み込み・表示・クリックの結果、広告識別子（IDFA、トラッキング許可時のみ）</td>
+              <td>アプリの起動時や操作時に自動的に送信されます。</td>
+              <td>Google等の分析・広告サービス側で処理されます（6をご覧ください）。本アプリは、クラッシュ情報を開発者へ送信する仕組みを使用していません。</td>
+            </tr>
+            <tr>
+              <th scope="row">購入情報</th>
+              <td>購入・復元した商品（月額プラン・年額プラン）、購入状態、購入結果（商品ID、価格）</td>
+              <td>購入・復元の操作時にAppleから取得します。</td>
+              <td>購入状態は端末内で確認します。購入結果（商品IDと価格）は、利用分析のためFirebase Analyticsに送信されます。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>取得しない情報</strong>：氏名、住所、電話番号、メールアドレス、生年月日、クレジットカード番号・有効期限・セキュリティコード、連絡先、写真、カメラ・マイクで得る情報、生体認証情報。本アプリはクレジットカードの情報を入力・取得しません。</p>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <p>取得した情報は、次の目的のためにのみ利用します。</p>
+      <ul>
+        <li>マイカードの還元率の比較、お店ごとにおトクなカードの表示</li>
+        <li>近くのお店の表示（位置情報の利用）</li>
+        <li>検索結果・検索履歴の表示、お気に入り・独自還元率の保存</li>
+        <li>オトク情報・キャンペーンの通知の配信</li>
+        <li>Premiumの購入、復元、有効な権利の確認</li>
+        <li>無料版での広告の表示、広告の配信と計測（トラッキングを許可した場合はパーソナライズ広告）</li>
+        <li>機能の改善、利用状況の分析、不具合の調査</li>
+        <li>情報修正リクエストおよびお問い合わせへの対応</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">権限</th>
+              <th scope="col">使う場面</th>
+              <th scope="col">許可しない場合の挙動</th>
+              <th scope="col">撤回方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">位置情報（アプリの使用中のみ）</th>
+              <td>「近くのお店マップ」で、現在地周辺のお店を検索するとき</td>
+              <td>近くのお店は表示されません。マップ画面から設定アプリを開く案内を表示します。その他の機能は利用できます。</td>
+              <td>iPhoneの「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「DorePay」</td>
+            </tr>
+            <tr>
+              <th scope="row">通知</th>
+              <td>設定画面で「オトク情報の通知」をオンにしたとき</td>
+              <td>通知は届きません。アプリ内で、おトク情報・キャンペーンを閲覧できます。</td>
+              <td>iPhoneの「設定」→「通知」→「DorePay」、またはアプリ内の通知設定をオフにする</td>
+            </tr>
+            <tr>
+              <th scope="row">トラッキング（App Tracking Transparency）</th>
+              <td>広告の表示方法で「パーソナライズを許可」を選んだとき</td>
+              <td>広告は表示されますが、パーソナライズには使用しません（端末識別子を広告に利用しません）。</td>
+              <td>iPhoneの「設定」→「プライバシーとセキュリティ」→「トラッキング」</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>上記以外の権限（カメラ、写真、連絡先、マイク、Face ID／Touch IDなど）は要求しません。</p>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <p><strong>端末内に保存するもの</strong>：マイカード、加入プログラムの選択、独自還元率、お気に入り、検索履歴、通知の設定、店舗・カードのデータのキャッシュ、表示設定など。データは本アプリの領域に保存され、iOSのファイル保護（端末の初回認証後まで保護）が適用されます。</p>
+      <p><strong>iPhoneのバックアップ</strong>：iCloudバックアップなどを有効にしている場合、端末内のデータはバックアップに含まれ、機種変更時に復元されることがあります。</p>
+      <p><strong>開発者のサーバー（Supabase）へ送信するもの</strong>：店舗・カード・還元率のデータを取得する際に、選択中のカードのIDと加入プログラムのIDを送信します。また、利用者が送信した情報修正リクエスト（対象の項目、自由記入欄、カードのID）を送信します。</p>
+      <p><strong>送信しないもの</strong>：現在地、検索キーワードの本文、氏名などの個人情報。現在地は、近くのお店の検索のためApple（MapKit）に送信される場合を除き、端末の外へ送信しません。</p>
+    </section>
+
+    <section id="external">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは、次のサービスに情報を送信します。送信先のプライバシーポリシーは、表の右端の列をご覧ください。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">送信先事業者・サービス名</th>
+              <th scope="col">送信される情報</th>
+              <th scope="col">利用目的</th>
+              <th scope="col">オプトアウト・設定の方法</th>
+              <th scope="col">送信先のプライバシーポリシー</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Google LLC（Firebase Analytics）</th>
+              <td>2の「自動的に取得される情報」と「購入情報」に記載の情報（端末・アプリ情報、インスタンスID、IPアドレス、画面名、利用イベント、購入結果）。検索キーワードの本文は送信しません。</td>
+              <td>利用状況の分析、機能の改善、不具合の調査</td>
+              <td>アプリ内に分析を停止する設定はありません。広告識別子（IDFA）は、トラッキングを許可した場合にのみ利用されます。</td>
+              <td><a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener noreferrer">Firebase のプライバシー</a>／<a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google のプライバシーポリシー</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Google LLC（Firebase Cloud Messaging）</th>
+              <td>通知用の端末トークン（FCMトークン）、選択した通知の時間帯（トピック）</td>
+              <td>オトク情報・キャンペーンの通知の配信</td>
+              <td>設定画面で通知をオフにする、またはiPhoneの「設定」→「通知」で停止する。</td>
+              <td><a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener noreferrer">Firebase のプライバシー</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Google LLC（Google Mobile Ads SDK／AdMob、User Messaging Platform）</th>
+              <td>広告リクエストの情報（広告枠、端末・OS・アプリの情報、IPアドレス）、同意の状態、広告識別子（トラッキング許可時のみ）</td>
+              <td>広告の配信と計測、広告の同意管理</td>
+              <td>iPhoneの「設定」→「プライバシーとセキュリティ」→「トラッキング」でDorePayの許可をオフにする。広告のプライバシー設定が表示される地域では、アプリの設定画面の「広告のプライバシー設定」から変更できます。</td>
+              <td><a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google のプライバシーポリシー</a>／<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener noreferrer">広告でのGoogleのデータ利用</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Unity Technologies（Unity Ads。AdMobのメディエーションで配信）</th>
+              <td>広告リクエストの情報（端末・OS・アプリの情報、IPアドレス）、広告識別子（トラッキング許可時のみ）</td>
+              <td>広告の配信と計測</td>
+              <td>上記のAdMobと同じiPhoneの設定で変更できます。</td>
+              <td><a href="https://unity.com/legal/privacy-policy" rel="noopener noreferrer">Unity のプライバシーポリシー</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Apple Inc.（MapKit）</th>
+              <td>近くのお店を検索する際の現在地（検索の中心座標と範囲）、検索カテゴリ、地図表示に伴う通信情報（IPアドレス等）</td>
+              <td>近くのお店の検索と地図の表示</td>
+              <td>iPhoneの「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「DorePay」で位置情報の許可を取り消す。</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">Apple のプライバシー</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Supabase Inc.（開発者のサーバー。データベースとAPI）</th>
+              <td>店舗・カード・還元率の取得リクエスト（選択中のカードID、加入プログラムID、店舗ID）、IPアドレス、情報修正リクエストの内容（対象の項目、自由記入欄、カードID）</td>
+              <td>還元率の表示、情報修正リクエストへの対応</td>
+              <td>情報修正リクエストは任意です。送信しない場合は、フォームを利用しないでください。</td>
+              <td><a href="https://supabase.com/privacy" rel="noopener noreferrer">Supabase のプライバシーポリシー</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Tally（お問い合わせフォーム。アプリ内ブラウザで開く）</th>
+              <td>利用者がフォームに入力した内容</td>
+              <td>お問い合わせへの対応</td>
+              <td>フォームへの入力は任意です。</td>
+              <td><a href="https://tally.so/help/privacy-policy" rel="noopener noreferrer">Tally プライバシーポリシー</a></td>
+            </tr>
+            <tr>
+              <th scope="row">提携先・キャンペーン掲載先の運営者</th>
+              <td>アプリからは、提携先リンクのIDとホスト名を分析情報として送信します（6の「Firebase Analytics」を参照）。移動先のサイトで入力・送信される情報は、移動先の運営者が取得します。</td>
+              <td>移動先のサービスの利用</td>
+              <td>移動先のサイトの設定に従います。</td>
+              <td>各運営者のサイトでご確認ください（事業者ごとに異なります）。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>本アプリは、上記以外の第三者のSDKや外部サービスを組み込んでいません。</p>
+    </section>
+
+    <section id="third-party">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <p><strong>第三者提供</strong>：法令に基づく場合を除き、本人の同意なく個人情報を第三者に提供しません。</p>
+      <p><strong>委託</strong>：サーバーとデータベースの運用をSupabase Inc.に委託しています。また、情報修正リクエストの内容は、開発者が対応状況を管理するためNotionの業務ツールに転記されます。</p>
+      <p><strong>外国にある第三者</strong>：6に記載の事業者には、主に米国の事業者（Google LLC、Apple Inc.、Unity Technologies、Supabase Inc.、Notion）が含まれます。これらの事業者には、6に記載の情報が送信されます。米国の個人情報保護制度については、<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">個人情報保護委員会の外国制度調査ページ</a>をご覧ください。各事業者の安全管理措置は、6の表に記載の各社のプライバシーポリシーに従います。</p>
+    </section>
+
+    <section id="ads">
+      <h2>8. トラッキング・広告</h2>
+      <ul>
+        <li>無料版では広告を表示します。Premiumの購入中は広告を表示しません。</li>
+        <li>App Tracking Transparency（ATT）で「トラッキングを許可」された場合に限り、広告識別子を使ったパーソナライズ広告と広告の計測を行います。拒否した場合は、パーソナライズに使用せず、広告を表示します。</li>
+        <li>当方は、他社のアプリやウェブサイトを横断して利用者を追跡することはありません。</li>
+        <li>欧州経済領域（EEA）などでは、広告の同意管理にUser Messaging Platformを使用します。同意は、アプリの設定画面の「広告のプライバシー設定」（表示される地域のみ）から変更できます。</li>
+        <li>広告の表示方法の選択は、初めて表示される画面で行います。選択後にiPhoneのトラッキング設定を変更した場合は、iPhone側の設定が優先されます。</li>
+      </ul>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金（Premium）</h2>
+      <p>Premiumは、広告を非表示にするなどの機能を提供する自動更新サブスクリプションです。決済はApple（App Store）が処理し、本アプリはクレジットカード情報を取得しません。</p>
+      <ul>
+        <li>商品：月額プラン（com.dorepay.adremoval.monthly）、年額プラン（com.dorepay.adremoval.yearly）</li>
+        <li>内容：広告の非表示、近くのお店マップの利用、加入プログラムの還元率への反映</li>
+        <li>購入状態の確認：端末内で、Appleが提供する購入情報をもとに確認します。購入状態を当方のサーバーへ送信することはありません。購入結果（商品IDと価格）は、利用分析のためFirebase Analyticsに送信されます。</li>
+        <li>無料試用期間：現行の商品設定にはありません。</li>
+        <li>復元：「購入を復元」から行えます。</li>
+      </ul>
+      <p>広告を視聴すると、近くのお店マップと加入プログラムの反映を6時間利用できる機能があります。この機能は、Premiumではなく一時的な利用機能です。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li>端末内のデータは、アプリ内で個別に削除できます（マイカード、お気に入り、独自還元率）。キャッシュは「設定」→「データ管理」→「キャッシュをクリア」で削除できます。</li>
+        <li>現在のバージョンには、検索履歴を一括で削除する画面はありません。検索履歴は、アプリを削除すると端末から削除されます。</li>
+        <li>アプリを削除すると、端末内のデータは削除されます。ただし、iPhoneのバックアップに含まれている場合は、復元時にデータが戻ることがあります。</li>
+        <li>情報修正リクエストは、対応に必要な期間保存します。削除を希望される場合は、15のお問い合わせ窓口へご連絡ください。</li>
+        <li>Firebase Analytics、AdMobなど外部サービス側の保存期間は、各社の規定に従います。</li>
+        <li>アカウント機能がないため、アカウントの削除機能はありません。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <ul>
+        <li><strong>組織的</strong>：個人開発のため、開発者（kizuna yoshihara）が個人情報の取扱いを管理しています。</li>
+        <li><strong>人的</strong>：個人情報へのアクセスは開発者本人に限ります。</li>
+        <li><strong>物理的</strong>：開発に使用する機器は、開発者が管理しています。</li>
+        <li><strong>技術的</strong>：端末内のデータにはiOSのファイル保護を適用しています。サーバーとの通信はHTTPSで行います。サーバーへの接続にはアプリに含める公開用のキーのみを使用し、管理用の権限を端末に含めません。</li>
+        <li><strong>外的環境</strong>：外国の事業者を利用しています。6の表に記載の各社の安全管理措置を確認しています。</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>12. 開示等の請求</h2>
+      <p>利用目的の通知、開示（第三者提供の記録を含む）、訂正・追加・削除、利用停止・消去、第三者提供の停止は、下記の窓口にメールでご請求ください。本人確認を行ったうえで対応します。手数料は無料です。当方は本ポリシーの第三者提供を行っていないため、第三者提供の記録は原則として存在しません。</p>
+      <p>端末内にしか保存されない情報（マイカード、お気に入り、独自還元率、検索履歴など）は、当方では保有していません。これらの情報は、アプリ内で確認・削除できます。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>本アプリは、13歳未満の方を主な対象としていません。未成年の方が利用する場合は、保護者の同意のもとご利用ください。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. ポリシーの変更</h2>
+      <p>本ポリシーの内容を変更する場合は、本ページに掲載し、最終改定日を更新します。重要な変更がある場合は、アプリ内のお知らせでも周知します。</p>
+      <p>2.0.0以前のバージョンを利用している場合も、アプリを更新すると本ポリシーの内容が適用されます。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li>事業者名：kizuna yoshihara</li>
+        <li>住所：請求があった場合に遅滞なく開示します。</li>
+        <li>メールアドレス：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+        <li>アプリ内の「設定」→「お問い合わせ」からも受け付けています。</li>
+      </ul>
+    </section>
+
+    <section id="terms">
+      <h2>16. 利用規約・購入条件</h2>
+      <p>アプリ内の「利用規約（EULA）」リンク先のApple標準使用許諾契約が、本アプリの利用条件として適用されます。本節は、Premiumの購入条件を補足します。</p>
+      <ul>
+        <li>Premiumは、月額プランと年額プランの自動更新サブスクリプションです。買い切り型の商品はありません。</li>
+        <li>購入代金は、Apple IDに請求されます。</li>
+        <li>サブスクリプションは、現在の期間終了の24時間前までに自動更新を停止しない限り更新されます。</li>
+        <li>解約（自動更新の停止）は、購入後にApp Storeのサブスクリプション管理画面から行えます。停止しても、支払い済みの期間中はPremiumを利用できます。</li>
+        <li>購入の復元は、アプリ内の「購入を復元」から行えます。</li>
+        <li>返金は、Appleの規約・手続に従います。</li>
+        <li>アプリに表示する還元率、対象店舗、カードの情報は参考情報です。実際の還元条件は、各カード会社・店舗の規定が優先されます。</li>
+      </ul>
+    </section>
+
+    <section id="tokusho">
+      <h2>17. 特定商取引法に基づく表記</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th scope="row">販売事業者</th><td>kizuna yoshihara</td></tr>
+            <tr><th scope="row">運営責任者</th><td>kizuna yoshihara</td></tr>
+            <tr><th scope="row">所在地・電話番号</th><td>請求があった場合、遅滞なく開示します。</td></tr>
+            <tr><th scope="row">メールアドレス</th><td><a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></td></tr>
+            <tr><th scope="row">販売価格</th><td>App Storeの購入画面に税込で表示します（月額プラン・年額プラン）。</td></tr>
+            <tr><th scope="row">追加負担</th><td>通信料は利用者の負担です。</td></tr>
+            <tr><th scope="row">支払方法・時期</th><td>App Store（Apple ID）の支払方法により、購入時および各更新時に請求されます。</td></tr>
+            <tr><th scope="row">提供時期</th><td>決済の完了後、直ちに提供します。</td></tr>
+            <tr><th scope="row">返品・キャンセル</th><td>デジタルコンテンツのため、購入後の返金は原則としてAppleの規約に従います。</td></tr>
+            <tr><th scope="row">自動更新と解約方法</th><td>自動更新されます。次回更新の前に、iPhoneの「設定」→ご自身の名前→「サブスクリプション」（App Storeのサブスクリプション管理画面）から更新を停止できます。</td></tr>
+            <tr><th scope="row">無料試用</th><td>現行の商品設定にはありません。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

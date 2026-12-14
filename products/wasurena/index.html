@@ -1,1 +1,350 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>わすれな | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>わすれな</h1><p>最終更新日：2026年7月31日</p><h2>取得・利用する情報</h2><p>リマインダー内容・日時・設定を端末内に保存し、ローカル通知を端末で予約します。Google AdMobによる広告表示時には、広告配信に必要な端末識別子・広告情報等がGoogleに送信される場合があります。広告トラッキングはiOSの許可を得た場合に限ります。</p><h2>お問い合わせ</h2><p>開示等の請求は <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="わすれなのプライバシーポリシー・利用規約・特定商取引法に基づく表記です。">
+  <title>わすれな | プライバシーポリシー・利用規約・特商法表示</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>わすれな プライバシーポリシー・利用規約・特定商取引法に基づく表記</h1>
+    <p class="meta">制定日：2026年4月16日　最終改定日：2026年12月14日</p>
+    <p>本ページは、iOSアプリ「わすれな」（App Store 表示名：Wasurena：リマインダー・タスク管理）の取り扱い、利用条件、および特定商取引法に基づく表記を定めたものです。本アプリをご利用いただく前に、本ページをお読みください。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#data">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#external">外部送信・第三者サービス</a></li>
+        <li><a href="#third-party">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#tracking">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#rights">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">プライバシーポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+        <li><a href="#terms">利用規約</a></li>
+        <li><a href="#tokusho">特定商取引法に基づく表記</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本プライバシーポリシーは、kizuna yoshihara（以下「当方」といいます）が提供するiOSアプリ「わすれな」（App Store 表示名：Wasurena：リマインダー・タスク管理、以下「本アプリ」といいます）に適用されます。本アプリには、ホーム画面ウィジェットなどの付随機能が含まれます。</p>
+      <p>本アプリは、ユーザー登録なしで利用できます。アカウント機能はありません。</p>
+    </section>
+
+    <section id="data">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリが取得し、または送信する情報は以下のとおりです。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">具体的な項目</th>
+              <th scope="col">取得方法・タイミング</th>
+              <th scope="col">保存場所・送信先</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>入力データ</td>
+              <td>タスクのタイトル、リマインド日時、メモ（任意）、重要フラグ、通知のオン・オフ、繰り返し・事前通知・追い通知の設定（Pro で設定した場合）、作成日時、完了日時</td>
+              <td>ユーザーが入力・編集したとき、タスクを完了したときに記録</td>
+              <td>端末内（SwiftData）</td>
+            </tr>
+            <tr>
+              <td>設定情報</td>
+              <td>通知の設定、カレンダー連携のオン・オフ、並び順、完了済みタスクの自動削除期間、表示言語、オンボーディングの表示状況</td>
+              <td>設定を変更したとき</td>
+              <td>端末内（UserDefaults）</td>
+            </tr>
+            <tr>
+              <td>端末の権限で得る情報</td>
+              <td>通知の許可状態、Appleカレンダーの書き込み先の一覧（カレンダー連携を使う場合のみ）</td>
+              <td>権限を求めたとき、設定画面を開いたとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>購入情報</td>
+              <td>Pro の購入・復元の結果、商品ID、Pro の有効状態</td>
+              <td>購入・復元したとき、起動時の状態確認時</td>
+              <td>Apple（決済）。端末内に有効状態を保存。分析データには商品IDが含まれます（第6条）</td>
+            </tr>
+            <tr>
+              <td>端末・アプリの情報（自動取得）</td>
+              <td>Firebase Analytics が収集する、アプリのインスタンスID、機種・OSの情報、アプリのバージョン、言語・地域、通信時のIPアドレス</td>
+              <td>アプリの起動時など</td>
+              <td>Google（Firebase Analytics）へ送信</td>
+            </tr>
+            <tr>
+              <td>利用状況（自動取得）</td>
+              <td>アプリの起動、画面表示（画面名）、タスクの作成・完了・再開・削除、設定の変更、通知の許可状態、購入・復元の結果、利用プラン（無料・Pro）</td>
+              <td>各操作を行ったとき</td>
+              <td>Google（Firebase Analytics）へ送信。タスクのタイトル・メモ・日時などの入力内容は含めません</td>
+            </tr>
+            <tr>
+              <td>広告識別子（IDFA）・広告情報</td>
+              <td>無料版で広告を表示する場合の広告識別子（ATTで許可された場合のみ）、広告配信に必要な端末情報・アプリ情報、広告の表示結果</td>
+              <td>無料版で広告を読み込むとき</td>
+              <td>Google（AdMob）へ送信</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>取得しない情報</strong>：氏名、住所、電話番号、メールアドレス、連絡先（アドレス帳）、写真、位置情報、マイク、カメラ、顔認証・指紋などの生体情報、健康情報、クレジットカード等の支払情報。支払情報はAppleが処理し、当方は取得しません。</p>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <p>取得した情報は、以下の目的にのみ利用します。</p>
+      <ul>
+        <li>タスクの作成・表示・並べ替え・完了管理など、本アプリの基本機能を提供するため</li>
+        <li>ローカル通知によるリマインド、Appleカレンダーへの書き出し、ホーム画面ウィジェットの表示のため</li>
+        <li>購入・復元の状態を確認し、Pro の機能を提供するため</li>
+        <li>無料版で広告を表示するため</li>
+        <li>不具合の把握、機能改善、利用状況の集計のため（Firebase Analytics）</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <ul>
+        <li><strong>通知</strong>：初回起動時などに許可を求めます。許可された場合、指定した時刻に端末内でリマインド通知を予約します。許可しない場合、通知は届きませんが、アプリ内の表示・操作は利用できます。撤回は、iOSの「設定」＞「通知」＞「わすれな」から行えます。アプリ内の通知設定からも通知をオフにできます。</li>
+        <li><strong>カレンダー</strong>：Pro の「Appleカレンダー連携」をオンにしたときに、カレンダーへのアクセスを求めます。許可された場合、選んだカレンダーにタスクを予定として追加・更新・削除します。許可しない場合、カレンダーへの書き込みは行われません。撤回は、iOSの「設定」＞「プライバシーとセキュリティ」＞「カレンダー」から行えます。</li>
+        <li><strong>トラッキング（App Tracking Transparency）</strong>：無料版で広告の準備を行う際に、許可を求めます。許可・拒否の選択はいつでも変更できます。変更は、iOSの「設定」＞「プライバシーとセキュリティ」＞「トラッキング」、またはアプリ内の設定画面から行えます。詳しくは第8条をご覧ください。</li>
+      </ul>
+      <p>上記以外の権限（カメラ、写真、位置情報、連絡先、マイク、顔認証など）は要求しません。</p>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <ul>
+        <li><strong>端末内</strong>：タスク、設定、Pro の有効状態は、ご利用の端末内にのみ保存します。ホーム画面ウィジェットに表示するため、タスクの一部（タイトル・日時など）をアプリグループの共有領域に保存します。これも端末内のみです。</li>
+        <li><strong>iCloud・クラウド同期</strong>：iCloudによるデータ同期は行いません。</li>
+        <li><strong>当方のサーバー</strong>：当方が運営するサーバーは使用していません。タスクの内容を当方へ送信・保存することはありません。</li>
+        <li><strong>日付の解釈</strong>：入力文から日時を読み取る処理は、端末内で行います。外部に送信することはありません。</li>
+        <li><strong>外部へ送信するもの</strong>：第6条に記載した、Firebase Analytics による利用状況・端末情報、AdMob による広告配信に必要な情報、Apple による購入処理に必要な情報です。</li>
+        <li><strong>外部へ送信しないもの</strong>：タスクのタイトル、メモ、リマインド日時などの入力内容、通知の内容、Appleカレンダーに書き込んだ内容は、当方や分析サービスへ送信しません。</li>
+      </ul>
+      <p>Appleカレンダーに書き込まれた予定は、利用者がお使いのカレンダーの仕組み（iCloud等）で同期される場合があります。その同期は、利用者のカレンダーアカウントの設定に従います。</p>
+    </section>
+
+    <section id="external">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは、以下の外部サービスを利用します。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">送信先事業者・サービス</th>
+              <th scope="col">送信される情報</th>
+              <th scope="col">利用目的</th>
+              <th scope="col">送信先のプライバシーポリシー</th>
+              <th scope="col">オプトアウト方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google LLC：Firebase Analytics</td>
+              <td>第2条の「端末・アプリの情報」「利用状況」（タスクの入力内容は含みません）、購入の結果と商品ID、利用プラン</td>
+              <td>不具合の把握、機能改善、利用状況の集計</td>
+              <td><a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener noreferrer">Firebase のプライバシー</a>／<a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google のプライバシーポリシー</a></td>
+              <td>アプリ内に分析の送信を停止する設定はありません。</td>
+            </tr>
+            <tr>
+              <td>Google LLC：Google AdMob（Google Mobile Ads SDK）</td>
+              <td>広告識別子（ATTで許可された場合のみ）、IPアドレス、端末情報、アプリ情報、広告の表示結果</td>
+              <td>無料版での広告の配信</td>
+              <td><a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google のプライバシーポリシー</a>／<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener noreferrer">広告での Google のデータ利用</a></td>
+              <td>iOSの「設定」＞「プライバシーとセキュリティ」＞「トラッキング」で、アプリのトラッキングを許可しないことを選べます。拒否した場合、パーソナライズされない広告が配信されます。</td>
+            </tr>
+            <tr>
+              <td>Apple Inc.：App Store（StoreKit）</td>
+              <td>購入・復元に必要な情報（Apple ID、商品、取引情報）</td>
+              <td>Pro の購入、復元、有効状態の確認</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">Apple のプライバシーポリシー</a></td>
+              <td>購入はAppleが処理します。購入の管理はiOSの設定から行えます。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>上記以外の外部サービスへ情報を送信することはありません。</p>
+      <p>旧バージョン（1.1.0 以前）では、Firebase Analytics による送信は行っていません。</p>
+    </section>
+
+    <section id="third-party">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <p>法令に基づく場合を除き、取得した情報を本人の同意なく第三者に提供することはありません。</p>
+      <p>当方は、第6条に記載したサービス以外に、個人情報の取り扱いを外部に委託していません。</p>
+      <p>第6条の事業者（Google LLC、Apple Inc.）は、主に米国に拠点を置いています。これらの事業者には、上記の情報が米国で取り扱われる場合があります。</p>
+      <ul>
+        <li><strong>当該国の個人情報保護制度</strong>：個人情報保護委員会の<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">外国における個人情報の保護に関する制度等の調査</a>をご参照ください。</li>
+        <li><strong>事業者の措置</strong>：各事業者の取り扱いは、第6条に記載したプライバシーポリシーをご参照ください。</li>
+      </ul>
+    </section>
+
+    <section id="tracking">
+      <h2>8. トラッキング・広告</h2>
+      <ul>
+        <li><strong>無料版</strong>：無料版では、Google AdMob によるバナー広告を表示します。広告の準備時に、iOSのApp Tracking Transparency（ATT）の許可を求めます。</li>
+        <li><strong>許可した場合</strong>：広告識別子を用いて、パーソナライズされた広告を配信する場合があります。</li>
+        <li><strong>拒否した場合</strong>：パーソナライズされない広告（非パーソナライズ広告）を配信します。タスク管理・通知などの機能は、拒否しても制限されません。</li>
+        <li><strong>許可の変更</strong>：iOSの「設定」＞「プライバシーとセキュリティ」＞「トラッキング」から、いつでも変更できます。</li>
+        <li><strong>Pro</strong>：Pro をご利用中は、広告を表示しません。ATT の許可を求めることもありません。</li>
+        <li><strong>同意管理（EEA・英国等）</strong>：本アプリは、EU・EEA・英国等の地域向けの同意管理フォーム（UMP）を表示していません。</li>
+        <li><strong>他社をまたぐ追跡</strong>：当方自身が、他社のアプリやWebサイトをまたいで利用者の行動を追跡する仕組みは持っていません。広告識別子を用いた広告配信は、ATTで許可された場合に限り、AdMob（第6条）が行います。</li>
+      </ul>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリには、以下の有料機能（わすれな Pro）があります。商品の詳細は、<a href="#terms">利用規約</a>をご参照ください。</p>
+      <ul>
+        <li>決済はAppleが処理します。当方がクレジットカード情報等の支払情報を取得することはありません。</li>
+        <li>Pro の有効状態は、Appleが発行する取引情報をもとに端末内で確認し、端末内に保存します。</li>
+        <li>購入・復元の結果と商品ID、利用プラン（無料・Pro）は、第6条の Firebase Analytics に送信されます。</li>
+        <li>機種変更や再インストールの際は、アプリ内の「購入を復元」から、購入状態を元に戻せます。</li>
+      </ul>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li><strong>タスク</strong>：タスク詳細画面から個別に削除できます。完了したタスクは、「削除しない」「7日後」「30日後」から選んだ期間の経過後に自動で削除されます。設定画面から、完了済みタスクを今すぐ削除することもできます。</li>
+        <li><strong>全データの削除</strong>：設定画面の「全データを削除」で、すべてのタスクを削除し、設定を初期値に戻します。連携したAppleカレンダーの予定も、あわせて削除されます。</li>
+        <li><strong>アンインストール</strong>：アプリを削除すると、端末内のタスクと設定は消去されます。ただし、Appleカレンダーに追加された予定は、アプリの削除では消えません。カレンダー側で削除してください。</li>
+        <li><strong>外部サービス側の保存</strong>：Firebase Analytics・AdMob・Appleに送信された情報の保存期間は、各事業者の規定に従います。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <p>当方は個人で開発・運営しており、次の措置を講じています。</p>
+      <ul>
+        <li><strong>組織的・人的</strong>：取得する情報を最小限にとどめ、タスクの内容を分析データに含めない設計にしています。</li>
+        <li><strong>技術的</strong>：タスクのデータは端末内に保存し、当方のサーバーに集約しません。開発・配布に用いるアカウントとパスワードは、第三者に共有せず管理します。</li>
+        <li><strong>外国にある事業者</strong>：第6条のGoogle・Appleが取り扱う情報については、各社の安全管理措置に従います。</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>12. 開示等の請求</h2>
+      <p>当方が保有する個人情報について、以下の請求を受け付けます。請求は、下記のメールアドレス宛にご連絡ください。</p>
+      <ul>
+        <li>利用目的の通知</li>
+        <li>開示（第三者提供の記録を含みます）</li>
+        <li>訂正・追加・削除</li>
+        <li>利用の停止・消去</li>
+        <li>第三者への提供の停止</li>
+      </ul>
+      <p>本人確認のうえ対応します。手数料は無料です。</p>
+      <p>タスクや設定は端末内にのみ保存されるため、当方はこれらを保有していません。タスクや設定の確認・削除は、アプリ内で行ってください（第10条）。Firebase Analytics・AdMob・Appleが保有する情報については、各社の手続きに従ってください。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>本アプリは、13歳未満の方を主な対象としていません。18歳未満の方は、保護者の方の同意のもとでご利用ください。13歳未満の方の個人情報を意図的に取得することはありません。保護者の方が、お子様の情報が当方に送信されていることに気付かれた場合は、お問い合わせください。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. プライバシーポリシーの変更</h2>
+      <p>本プライバシーポリシーは、必要に応じて改定することがあります。改定した場合は、本ページに改定日を表示します。重要な変更がある場合は、本ページおよびアプリのアップデート情報でお知らせします。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li><strong>事業者名</strong>：kizuna yoshihara</li>
+        <li><strong>住所</strong>：請求があった場合に遅滞なく開示します。</li>
+        <li><strong>メールアドレス</strong>：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+      </ul>
+      <p>開示等の請求、取り扱いに関するお問い合わせ・苦情は、上記のメールアドレスで受け付けます。</p>
+    </section>
+
+    <hr>
+
+    <section id="terms">
+      <h2>利用規約</h2>
+      <h3>1. 規約の適用</h3>
+      <p>本規約は、kizuna yoshihara（以下「開発者」）が提供するアプリ「わすれな」のすべての利用者に適用されます。</p>
+      <h3>2. 有料機能</h3>
+      <p>本アプリには、以下の有料機能（わすれな Pro）があります。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">商品</th>
+              <th scope="col">商品ID</th>
+              <th scope="col">種類・期間</th>
+              <th scope="col">無料試用</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>わすれな Pro（買い切り）</td>
+              <td>com.kizuna0411.Wasurena.pro</td>
+              <td>非消耗型（買い切り）。一度の購入で、継続して機能が有効になります。</td>
+              <td>なし</td>
+            </tr>
+            <tr>
+              <td>わすれな Pro 月額</td>
+              <td>com.kizuna0411.Wasurena.pro.monthly</td>
+              <td>自動更新型のサブスクリプション（1か月ごと）</td>
+              <td>なし</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Pro では、繰り返しリマインダー、事前通知・未完了時の再通知、ホーム画面ウィジェット、Appleカレンダー連携の各機能が利用でき、広告は表示されません。無料版では、一部の機能に制限があり、バナー広告が表示されます。</p>
+      <h3>3. サブスクリプションの自動更新と解約</h3>
+      <ul>
+        <li>月額プランは、現在の期間の終了日の24時間前までに解約しない限り、1か月ごとに自動的に更新され、料金がApple IDに請求されます。</li>
+        <li>解約（自動更新の停止）は、iOSの「設定」＞［ご自身のApple ID］＞「サブスクリプション」から行えます。アプリ内の「サブスクリプションを管理」からも、App Store のサブスクリプション管理画面を開けます。</li>
+        <li>解約後も、現在の期間の終了までは Pro の機能をご利用いただけます。</li>
+      </ul>
+      <h3>4. 購入の復元</h3>
+      <p>機種変更時やアプリの再インストール時には、購入時と同じApple IDを使用することで、アプリ内の「購入を復元」から購入状態を元に戻せます。</p>
+      <h3>5. 免責事項</h3>
+      <p>開発者は、本アプリの利用により利用者に生じた損害について、開発者の故意または重大な過失による場合を除き、責任を負いません。ただし、消費者契約法その他の法令により開発者の責任が認められる場合は、この限りではありません。通知は端末の設定や状態により届かない場合があります。本アプリの正確性や継続性を保証するものではありません。</p>
+      <h3>6. 規約の変更</h3>
+      <p>本規約は、必要に応じて改定することがあります。改定後に本アプリを利用された場合、改定後の規約に同意したものとみなします。</p>
+    </section>
+
+    <hr>
+
+    <section id="tokusho">
+      <h2>特定商取引法に基づく表記</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th scope="row">販売事業者</th><td>kizuna yoshihara</td></tr>
+            <tr><th scope="row">運営責任者</th><td>kizuna yoshihara</td></tr>
+            <tr><th scope="row">所在地</th><td>請求があった場合に遅滞なく開示します。</td></tr>
+            <tr><th scope="row">電話番号</th><td>請求があった場合に遅滞なく開示します。</td></tr>
+            <tr><th scope="row">メールアドレス</th><td><a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></td></tr>
+            <tr><th scope="row">販売価格</th><td>App Store の購入画面に表示される価格（税込）。</td></tr>
+            <tr><th scope="row">商品代金以外の必要料金</th><td>インターネット通信料等は利用者の負担となります。</td></tr>
+            <tr><th scope="row">支払方法</th><td>App Store（Apple ID に登録された支払方法）。</td></tr>
+            <tr><th scope="row">支払時期</th><td>購入を確定したときに請求されます。月額プランは、更新のたびに自動で請求されます。</td></tr>
+            <tr><th scope="row">提供時期</th><td>決済が完了した後、すぐに利用できます。</td></tr>
+            <tr><th scope="row">返品・キャンセル</th><td>デジタルコンテンツの性質上、購入確定後の返品・返金は、Apple の規定に従います。返金を希望される場合は、Apple のサポートへお問い合わせください。</td></tr>
+            <tr><th scope="row">自動更新と解約方法</th><td>月額プランは自動更新されます。解約は、iOSの「設定」＞［ご自身のApple ID］＞「サブスクリプション」から行えます。詳しくは利用規約の第3条をご覧ください。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 わすれな All Rights Reserved.</footer>
+  </main>
+</body>
+</html>

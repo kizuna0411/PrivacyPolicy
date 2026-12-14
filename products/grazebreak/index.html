@@ -103,6 +103,34 @@
       padding-left: 12px;
       margin-top: 10px;
     }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 10px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+      color: #dbe5f5;
+      line-height: 1.6;
+    }
+    th {
+      color: var(--cyan);
+      background: #080c16;
+      font-weight: 700;
+    }
+    .issued {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: right;
+    }
     footer {
       margin-top: 28px;
       text-align: center;
@@ -122,8 +150,8 @@
         <a class="brand" href="./index.html">GRAZE BREAK</a>
         <h1 data-lang="en">Privacy Policy</h1>
         <h1 data-lang="ja">プライバシーポリシー</h1>
-        <div class="updated" data-lang="en">Last Updated: November 26, 2026</div>
-        <div class="updated" data-lang="ja">最終更新日：2026年11月26日</div>
+        <div class="updated" data-lang="en">Last Updated: December 14, 2026</div>
+        <div class="updated" data-lang="ja">最終更新日：2026年12月14日</div>
       </div>
       <div class="lang-switch">
         <button id="btn-en" onclick="setLang('en')">English</button>
@@ -133,137 +161,453 @@
 
     <div data-lang="en">
       <section>
-        <h2>1. Overview</h2>
-        <p>The iOS application "GRAZE BREAK" (the "App") respects your privacy and is committed to protecting personal information. The App does not require account registration or login, and the developer does not collect or store directly identifiable personal data (such as your name, email address, or street address) on any proprietary server.</p>
-        <p>Your game progress (scores, coins, unlocked stages, pilots, upgrades, and settings) is stored locally on your device only.</p>
+        <h2>1. Scope</h2>
+        <p>This policy explains how the iOS app "GRAZE BREAK" (App Store name: "GRAZE BREAK: Bullet Hell Shmup"; Japanese App Store name: "GRAZE BREAK: 弾幕シューティング"; bundle ID: jp.grazebreak.app) (the "App") handles information. It covers the App and all of its in-app features. The App has no widget, app extension, or companion app.</p>
+        <p>The business operator is kizuna yoshihara (see section 15 for contact details).</p>
       </section>
 
       <section>
-        <h2>2. Third-Party Services & Data Collected</h2>
-        <p>The App uses the following third-party services (SDKs) to deliver advertisements, analyze gameplay usage, provide leaderboards, and process in-app purchases. These services may automatically collect and process device identifiers, advertising data, approximate location, in-app interactions, and crash/diagnostic data.</p>
+        <h2>2. Information We Handle</h2>
+        <p>The App does not require an account or sign-in. Game Center sign-in is optional.</p>
+        <p>The App does not collect your name, email address, postal address, phone number, contacts, photos, camera or microphone input, precise location, health data, or payment card numbers. The App has no free-text input fields.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Category</th><th scope="col">Items</th><th scope="col">When and how it is obtained</th><th scope="col">Where it is stored</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Game progress</td><td>Coins, unlocked stages, pilots, upgrades, best scores, daily challenge records, purchase status cache</td><td>Saved automatically as you play</td><td>On your device only</td></tr>
+              <tr><td>Suspended run</td><td>Data needed to resume a run you left in progress</td><td>Saved automatically during a run</td><td>On your device only, deleted when the run ends</td></tr>
+              <tr><td>Settings</td><td>Volume, haptics, control style, language, daily notification on/off, tutorial status</td><td>When you change a setting</td><td>On your device only</td></tr>
+              <tr><td>Game Center</td><td>Scores you submit, Game Center display name, Game Center player ID (managed by Apple)</td><td>After you sign in to Game Center and finish a run</td><td>Apple's Game Center servers. Scores that have not been sent yet are kept on your device until they are sent.</td></tr>
+              <tr><td>Advertising data</td><td>Advertising identifier (IDFA only if you allow tracking; otherwise IDFV), IP address, device model and OS version, approximate location estimated by the ad SDKs, ad views and clicks</td><td>When ads are requested and shown</td><td>Servers of Google and Unity (see section 6)</td></tr>
+              <tr><td>Analytics</td><td>App instance ID, device and OS information, country and language, gameplay events (stage progress; run results such as score, survival time, rank, protocol level, quitting a run), ad events, purchase events and transaction details, user properties (highest stage, number of cleared stages, highest protocol, Ad-Free Pack status), result of the tracking prompt</td><td>Automatically while you use the App</td><td>Google Firebase Analytics servers. The developer sees these as reports in the Firebase console.</td></tr>
+              <tr><td>Purchase information</td><td>Purchase and restore status of the Ad-Free Pack</td><td>When you purchase or restore</td><td>Apple (App Store). The App keeps the last confirmed status on your device.</td></tr>
+              <tr><td>Notification setting</td><td>Whether notifications are allowed for the App</td><td>When you turn on daily notifications</td><td>Managed by iOS. Used to schedule local notifications on your device.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The developer does not operate a game server and does not receive or store your game data directly. Analytics data reaches the developer only as reports in the Firebase console.</p>
+      </section>
+
+      <section>
+        <h2>3. Purposes of Use</h2>
         <ul>
-          <li>
-            <strong>Google AdMob (Google LLC)</strong>: Used to serve and measure banner, interstitial, and rewarded advertisements.<br />
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> /
-            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How AdMob uses data</a>
-          </li>
-          <li>
-            <strong>Unity Ads (Unity Technologies)</strong>: An advertising partner that delivers ads through Google AdMob mediation (banner, interstitial, and rewarded).<br />
-            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Game Player and App User Privacy Policy</a>
-          </li>
-          <li>
-            <strong>Firebase Analytics (Google LLC)</strong>: Used for anonymous usage statistics to track stage progression, improve game balance, and diagnose issues.<br />
-            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>
-          </li>
-          <li>
-            <strong>Apple Game Center (Apple Inc.)</strong>: Used when you choose to sign in, to display leaderboards (BLITZ / FULL RUN / DAILY / PROTOCOL) and submit scores.<br />
-            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>
-          </li>
-          <li>
-            <strong>Apple StoreKit (In-App Purchase)</strong>: Used to process and restore the one-time "Ad-Free Pack" purchase. Payment information is handled exclusively by Apple and is never accessible to the developer.
-          </li>
+          <li>Saving your game progress, settings, and suspended runs on your device so you can keep playing.</li>
+          <li>Showing leaderboards (BLITZ / FULL RUN / DAILY / PROTOCOL) and submitting scores through Game Center.</li>
+          <li>Sending daily challenge reminders as local notifications.</li>
+          <li>Showing banner, interstitial, and rewarded ads through Google AdMob and Unity Ads (mediated by AdMob), and measuring their results.</li>
+          <li>Managing ad consent (Google User Messaging Platform) and the tracking permission (App Tracking Transparency).</li>
+          <li>Understanding how the game is played, balancing it, and finding and fixing problems using Firebase Analytics.</li>
+          <li>Processing and restoring the Ad-Free Pack purchase through Apple.</li>
+          <li>Sharing a result image only when you choose to share it.</li>
         </ul>
       </section>
 
       <section>
-        <h2>3. Tracking (ATT) &amp; Ad Consent</h2>
-        <p>To deliver relevant advertisements, the App displays Apple's App Tracking Transparency (ATT) prompt once after your first launch.</p>
-        <p>You can play the full game even if you choose "Ask App Not to Track"—non-personalized ads will be shown instead. You can change your tracking preference anytime in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
-        <p>Users in the European Economic Area, the United Kingdom, Switzerland, and U.S. states with applicable privacy laws are shown a consent message provided by Google (Google User Messaging Platform) before ads are loaded. You can review or change your choices anytime from Settings &gt; Privacy &gt; "Ad privacy settings" in the App.</p>
-        <p class="note">If you purchase the one-time "Ad-Free Pack", banner and interstitial ads are removed and the tracking prompt and consent message are no longer shown.</p>
+        <h2>4. Device Permissions</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Permission</th><th scope="col">When it is requested</th><th scope="col">If you decline</th><th scope="col">How to change it</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Notifications</td><td>When you turn on the daily challenge notification in the App (sent at 8:00 local time)</td><td>Daily reminders are not sent. Everything else works.</td><td>iOS Settings &gt; Notifications &gt; GRAZE BREAK</td></tr>
+              <tr><td>App Tracking Transparency (ATT)</td><td>Once, on the home screen after you close the first-launch tutorial. It is not shown during play, and not shown after the Ad-Free Pack is purchased.</td><td>Ads are shown without personalization, and the IDFA is not used. You can play the full game.</td><td>iOS Settings &gt; Privacy &amp; Security &gt; Tracking</td></tr>
+              <tr><td>Game Center sign-in</td><td>When the App starts, it connects to Game Center. If you are not signed in, Apple's sign-in screen may appear.</td><td>You can play without Game Center. Scores are kept on your device and sent after you sign in.</td><td>Sign out in Game Center or in iOS Settings</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The App does not request location, camera, microphone, photo library, contacts, calendar, health, or motion permissions.</p>
       </section>
 
       <section>
-        <h2>4. Children's Privacy</h2>
-        <p>The App is not directed toward children under 13 years of age. We do not knowingly collect personal information from children under 13 without parental consent.</p>
+        <h2>5. Storage and Transmission</h2>
+        <p><strong>Stored on your device:</strong> game progress, settings, suspended runs, scores not yet sent to Game Center, and the last confirmed Ad-Free Pack status.</p>
+        <p><strong>Stored by Apple:</strong> Game Center scores and your App Store purchase records.</p>
+        <p><strong>Sent to the developer's server:</strong> none. The developer does not operate a server for the App.</p>
+        <p>Information sent to Google, Unity, and Apple is described in section 6. Deleting the App removes the data on your device (see section 10).</p>
       </section>
 
       <section>
-        <h2>5. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time due to legal changes or app updates. Any significant changes will be posted on this page.</p>
+        <h2>6. Third-Party Services and Transmission of Information</h2>
+        <p>The App uses the following third-party services. Each service receives the information listed for it when the feature runs. The table below is provided under the Telecommunications Business Act (Article 27-12).</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Recipient and service</th><th scope="col">Information sent</th><th scope="col">Purpose</th><th scope="col">Privacy policy</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Google LLC (United States): Google AdMob (Google Mobile Ads SDK) and Google User Messaging Platform (consent)</td><td>Advertising identifier (IDFA only with tracking permission), IDFV, IP address, device information, ad requests and interactions, approximate location estimated by Google</td><td>Showing and measuring ads, managing consent</td><td><a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> / <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener noreferrer">How Google uses data from sites and apps</a></td></tr>
+              <tr><td>Unity Technologies (United States): Unity Ads, delivered through AdMob mediation</td><td>Advertising identifier, device information, IP address, ad requests and interactions</td><td>Showing banner, interstitial, and rewarded ads</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></td></tr>
+              <tr><td>Google LLC (United States): Firebase Analytics</td><td>App instance ID, device and OS information, country and language, gameplay and ad events, purchase transaction details, user properties, result of the tracking prompt, approximate location estimated from IP address, IDFA only with tracking permission</td><td>Understanding how the game is played, balancing it, finding and fixing problems</td><td><a href="https://firebase.google.com/support/privacy?hl=en" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></td></tr>
+              <tr><td>Apple Inc. (United States): Game Center</td><td>Game Center player ID, display name, submitted scores. Friends-only rankings use your Game Center friends list.</td><td>Leaderboards and score submission</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></td></tr>
+              <tr><td>Apple Inc. (United States): App Store (StoreKit)</td><td>Purchase and restore requests and their transaction information</td><td>Processing and restoring the Ad-Free Pack</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>How to limit this transmission:</strong></p>
+        <ul>
+          <li><strong>Tracking:</strong> deny the ATT prompt, or turn GRAZE BREAK off in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. The IDFA is then not used, and ads are not personalized.</li>
+          <li><strong>Ad consent:</strong> in regions where consent is required, change your choices from the App's Settings &gt; Privacy &gt; "Ad privacy settings". This item appears only in those regions.</li>
+          <li><strong>Analytics:</strong> the App has no switch to stop Firebase Analytics. Deleting the App stops all collection from that device.</li>
+          <li><strong>Game Center:</strong> without signing in to Game Center, scores are not sent to it. You can still play.</li>
+          <li><strong>Ads:</strong> buying the Ad-Free Pack stops banner, interstitial, and rewarded ads from being shown.</li>
+        </ul>
       </section>
 
       <section>
-        <h2>6. Contact</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us:</p>
+        <h2>7. Third-Party Provision, Outsourcing, and Transfers Abroad</h2>
+        <p>Except where required by law, the developer does not provide your information to third parties and does not sell it. The developer does not entrust your information to any outsourcing contractor.</p>
+        <p>Google LLC, Unity Technologies, and Apple Inc. are the services listed in section 6. Information sent to them is handled under their own policies. These companies are in the United States, and information sent to them is generally processed in the United States. It may also be processed in other countries where they operate data centers.</p>
+        <p>For information on the personal information protection systems of foreign countries, see the Personal Information Protection Commission: <a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" target="_blank" rel="noopener noreferrer">https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku</a>. For each company's security measures, see the privacy policy linked in section 6.</p>
+      </section>
+
+      <section>
+        <h2>8. Tracking and Advertising</h2>
+        <ul>
+          <li>The App uses the advertising identifier (IDFA) for ad delivery and measurement, and for tracking across other companies' apps and websites, only if you allow tracking in the ATT prompt.</li>
+          <li>Before you answer the prompt, ads are shown without the IDFA. If you decline, the IDFA is not used and ads are not personalized.</li>
+          <li>In the European Economic Area, the United Kingdom, Switzerland, and U.S. states with applicable privacy laws, Google's consent message appears before ads are loaded. Where consent is required, ads are loaded only after consent has been obtained.</li>
+          <li>Banner ads appear on the menu and result screens. Interstitial ads may appear when you leave the result screen, under set conditions. Rewarded ads are optional and give coin doubling, one revive, or one level-up reroll.</li>
+          <li>If you buy the Ad-Free Pack, no ads are shown, the tracking prompt is not shown, and the consent message is not shown.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>9. In-App Purchases</h2>
+        <p>The App has one in-app purchase: the "Ad-Free Pack" (product ID: jp.grazebreak.adfree; non-consumable, one-time purchase). Its price, including tax, is shown on the App Store purchase screen. It:</p>
+        <ul>
+          <li>removes banner and interstitial ads;</li>
+          <li>automatically doubles the coins you earn in every run; and</li>
+          <li>lets you use one revive and one level-up reroll per run in normal modes without watching an ad.</li>
+        </ul>
+        <p>Payment is processed by Apple. Neither the App nor the developer receives card numbers or other payment details.</p>
+        <p>To restore a purchase, use "Restore Purchases" in the App's Settings. Restoring works on any device signed in with the same Apple ID.</p>
+        <p>The App keeps the last confirmed purchase status on your device, so the Ad-Free Pack still applies when you are offline. When you buy the pack, the App sends purchase, cancellation, and failure events to Firebase Analytics. When a purchase succeeds, the transaction details (product ID, price, currency, and transaction information) are sent as well.</p>
+        <p>The App has no subscriptions and no free trial.</p>
+      </section>
+
+      <section>
+        <h2>10. Retention and Deletion</h2>
+        <ul>
+          <li><strong>Data on your device</strong> (progress, settings, suspended runs, scores not yet sent): deleted when you delete the App from your iPhone. The App has no separate reset function.</li>
+          <li><strong>Game Center scores and Apple purchase records</strong> remain with Apple and follow Apple's rules. You can restore the Ad-Free Pack with the same Apple ID.</li>
+          <li><strong>Analytics and advertising data</strong> is kept by Google and Unity under their own policies. The developer cannot delete individual records from those services.</li>
+          <li>The App has no account, so there is no account to delete.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>11. Security Measures</h2>
+        <p>The App is developed and operated by one individual. The measures below fit that setup.</p>
+        <ul>
+          <li><strong>Organizational:</strong> only the developer manages the App's developer accounts and analytics console.</li>
+          <li><strong>Personnel:</strong> the developer does not share login information for developer accounts with anyone else.</li>
+          <li><strong>Physical:</strong> the developer's devices are protected by their own device lock.</li>
+          <li><strong>Technical:</strong> data on your device is protected by the iOS app sandbox. Communication with Google, Unity, Apple, and Firebase uses encrypted connections through each company's SDK or service.</li>
+          <li><strong>External environment:</strong> for Google, Unity, and Apple, the security measures are those described in their own privacy policies (see section 6).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>12. Requests for Disclosure and Correction</h2>
+        <p>You may ask the developer to:</p>
+        <ul>
+          <li>notify you of the purpose of use of your information;</li>
+          <li>disclose your information, including records of third-party provision;</li>
+          <li>correct, add, or delete your information;</li>
+          <li>stop using or erase your information; or</li>
+          <li>stop providing your information to third parties.</li>
+        </ul>
+        <p>Send requests by email to kyoshihara0411@gmail.com. The developer will confirm your identity before responding and will respond without delay. There is no fee.</p>
+        <p>Game progress and settings are stored only on your device, so the developer does not hold them and cannot disclose or correct them. The App has no screen for viewing or erasing that data. Deleting the App erases it.</p>
+      </section>
+
+      <section>
+        <h2>13. Children</h2>
+        <p>The App is not directed at children under 13, and the developer does not knowingly collect personal information from children under 13. If you are under 13, use the App only with the consent of a parent or guardian. If the developer learns that it has collected personal information from a child under 13 without parental consent, the developer will delete it promptly.</p>
+      </section>
+
+      <section>
+        <h2>14. Changes to This Policy</h2>
+        <p>This policy may be revised as laws or the App change. A revised policy takes effect when it is posted on this page, and the "Last Updated" date changes. Significant changes are announced on this page and, where appropriate, in the App Store release notes.</p>
+      </section>
+
+      <section>
+        <h2>15. Contact and Complaints</h2>
         <p>
-          Developer: GRAZE BREAK Team<br />
+          Business operator: kizuna yoshihara<br />
+          Address: disclosed without delay upon request<br />
           Email: <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a>
         </p>
+        <p>Questions and complaints about personal information are handled at the same address.</p>
       </section>
+
+      <section>
+        <h2>16. Terms of Use and Purchase Terms</h2>
+        <ul>
+          <li>The App is for personal, non-commercial entertainment. Do not reverse engineer, modify, or redistribute the App, and do not interfere with its operation or with Game Center.</li>
+          <li>The App is provided as is. The developer does not guarantee that it will be uninterrupted or error-free.</li>
+          <li>The Ad-Free Pack is a one-time, non-consumable purchase tied to your Apple ID. It can be restored on devices signed in with the same Apple ID.</li>
+          <li>Refunds follow Apple's policies and procedures.</li>
+          <li>Ads come from third-party advertising networks. The developer is not responsible for the content of ads or of the sites they link to.</li>
+          <li>These terms may change as described in section 14. The laws of Japan govern these terms.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>17. Specified Commercial Transactions Act (Japan)</h2>
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              <tr><th scope="row">Seller</th><td>kizuna yoshihara</td></tr>
+              <tr><th scope="row">Person responsible for operations</th><td>kizuna yoshihara</td></tr>
+              <tr><th scope="row">Address and phone number</th><td>Disclosed without delay upon request</td></tr>
+              <tr><th scope="row">Email</th><td><a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></td></tr>
+              <tr><th scope="row">Price</th><td>Ad-Free Pack: one-time purchase, price including tax as shown on the App Store purchase screen</td></tr>
+              <tr><th scope="row">Additional charges</th><td>None within the App. Data charges for your connection are paid by you.</td></tr>
+              <tr><th scope="row">Payment method and timing</th><td>Paid through your Apple ID payment method when the purchase is confirmed</td></tr>
+              <tr><th scope="row">Delivery</th><td>Available immediately after payment is completed</td></tr>
+              <tr><th scope="row">Returns and cancellations</th><td>Because this is digital content, purchases generally cannot be cancelled or returned after confirmation. Refunds follow Apple's policies and procedures.</td></tr>
+              <tr><th scope="row">Automatic renewal and cancellation</th><td>Not applicable. The Ad-Free Pack is a one-time purchase with no renewal.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="issued">Established: November 23, 2026 ／ Last revised: December 14, 2026</p>
     </div>
 
     <div data-lang="ja">
       <section>
-        <h2>1. 基本方針</h2>
-        <p>iOS アプリ「GRAZE BREAK」（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本アプリはアカウント登録やログインを必要とせず、開発者が独自サーバーへ氏名・メールアドレス・住所等の個人を直接特定できる情報を収集・保存することはありません。</p>
-        <p>ゲームの進行状況（スコア・コイン・解放済みステージ・機体・強化内容・設定）はお使いの端末内にのみ保存されます。</p>
+        <h2>1. 適用範囲</h2>
+        <p>本ポリシーは、iOS アプリ「GRAZE BREAK」（App Store 表示名：「GRAZE BREAK: 弾幕シューティング」、英語表記：GRAZE BREAK: Bullet Hell Shmup、バンドル ID：jp.grazebreak.app）（以下「本アプリ」）が情報をどのように扱うかを説明します。本アプリの全機能が対象です。本アプリにはウィジェット、App Extension、付随アプリはありません。</p>
+        <p>事業者は kizuna yoshihara です（連絡先は 15 をご覧ください）。</p>
       </section>
 
       <section>
-        <h2>2. 第三者サービスの利用と収集される情報</h2>
-        <p>本アプリは、広告配信・利用状況の分析・ランキング機能・アプリ内課金の提供のため、以下の第三者サービス（SDK）を利用しています。これらのサービスにより、デバイス識別子、広告データ、おおよその位置情報、アプリ内の操作・プレイ履歴、クラッシュ・診断情報などが自動的に送信・処理される場合があります。</p>
+        <h2>2. 取得する情報</h2>
+        <p>本アプリはアカウント登録やログインを必要としません。Game Center へのサインインは任意です。</p>
+        <p>本アプリは、氏名、メールアドレス、住所、電話番号、連絡先、写真、カメラやマイクの入力、正確な位置情報、健康情報、クレジットカード番号を取得しません。自由記述の入力欄もありません。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">区分</th><th scope="col">具体的な項目</th><th scope="col">取得の時期・方法</th><th scope="col">保存場所</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>ゲームの進行状況</td><td>コイン、解放済みステージ、機体、強化内容、ベストスコア、デイリーの記録、購入状態の端末内キャッシュ</td><td>プレイに応じて自動的に保存</td><td>お使いの端末内のみ</td></tr>
+              <tr><td>中断したラン</td><td>途中で離れたランを再開するためのデータ</td><td>ラン中に自動的に保存</td><td>お使いの端末内のみ（ランが終わると削除）</td></tr>
+              <tr><td>設定</td><td>音量、振動、操作方式、言語、デイリー通知のオン／オフ、チュートリアルの表示状況</td><td>設定を変更したとき</td><td>お使いの端末内のみ</td></tr>
+              <tr><td>Game Center</td><td>送信したスコア、Game Center の表示名、Game Center のプレイヤー ID（Apple が管理）</td><td>Game Center にサインインしてランを終えたとき</td><td>Apple の Game Center サーバー。未送信のスコアは送信されるまで端末内に保存。</td></tr>
+              <tr><td>広告関連のデータ</td><td>広告識別子（IDFA はトラッキングを許可した場合のみ、それ以外は IDFV）、IP アドレス、端末機種・OS バージョン、広告 SDK が推定するおおよその位置情報、広告の表示・クリック</td><td>広告を要求・表示したとき</td><td>Google および Unity のサーバー（6 参照）</td></tr>
+              <tr><td>分析データ</td><td>アプリインスタンス ID、端末・OS 情報、国・言語、プレイのイベント（ステージ進行、スコア・生存時間・ランク・プロトコル段階・途中終了などのラン結果）、広告のイベント、購入のイベントと取引情報、ユーザープロパティ（最高到達ステージ、クリアしたステージ数、最高プロトコル、広告削除パックの購入状況）、トラッキング許可ダイアログの回答</td><td>利用中に自動的に送信</td><td>Google Firebase Analytics のサーバー。開発者は Firebase コンソールのレポートとして閲覧します。</td></tr>
+              <tr><td>購入情報</td><td>広告削除パックの購入・復元の状態</td><td>購入・復元したとき</td><td>Apple（App Store）。本アプリは最後に確認した状態を端末内に保存します。</td></tr>
+              <tr><td>通知の設定</td><td>本アプリの通知が許可されているか</td><td>デイリー通知をオンにしたとき</td><td>iOS が管理。端末内でローカル通知を予約するために使用します。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>開発者は本アプリのゲームサーバーを運用しておらず、ゲームのデータを直接受け取ったり保存したりしません。分析データは Firebase コンソールのレポートとしてのみ開発者が確認できます。</p>
+      </section>
+
+      <section>
+        <h2>3. 利用目的</h2>
         <ul>
-          <li>
-            <strong>Google AdMob（Google LLC）</strong>：バナー広告、インタースティシャル広告、リワード広告の配信および成果測定のために利用します。<br />
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a> ／
-            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob におけるデータの取り扱い</a>
-          </li>
-          <li>
-            <strong>Unity Ads（Unity Technologies）</strong>：Google AdMob のメディエーションを通じて広告（バナー広告、インタースティシャル広告、リワード広告）を配信する広告パートナーです。<br />
-            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity ゲームプレイヤーおよびアプリユーザー向けプライバシーポリシー</a>
-          </li>
-          <li>
-            <strong>Firebase Analytics（Google LLC）</strong>：ステージ進行状況、ゲームバランス改善、不具合の把握およびアプリ品質向上のための匿名利用統計に利用します。<br />
-            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase のプライバシーとセキュリティ</a>
-          </li>
-          <li>
-            <strong>Apple Game Center（Apple Inc.）</strong>：任意でサインインした場合、スコアランキング（BLITZ / FULL RUN / DAILY / PROTOCOL）の表示およびスコア送信に利用します。<br />
-            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple プライバシーポリシー</a>
-          </li>
-          <li>
-            <strong>Apple StoreKit（App 内課金）</strong>：買い切りの「広告削除パック」の購入および復元処理に利用します。決済情報は Apple により管理され、開発者がクレジットカード情報等を取得することはありません。
-          </li>
+          <li>ゲームの進行状況、設定、中断したランを端末内に保存し、続きからプレイできるようにするため。</li>
+          <li>Game Center を通じて、ランキング（BLITZ / FULL RUN / DAILY / PROTOCOL）の表示とスコアの送信を行うため。</li>
+          <li>デイリーチャレンジのお知らせを、ローカル通知として送るため。</li>
+          <li>Google AdMob と、AdMob のメディエーションを通じた Unity Ads により、バナー・インタースティシャル・リワード広告を表示し、その成果を測定するため。</li>
+          <li>広告の同意管理（Google User Messaging Platform）と、トラッキングの許可（App Tracking Transparency）を管理するため。</li>
+          <li>Firebase Analytics により、ゲームの遊ばれ方を把握し、ゲームバランスの改善や不具合の発見・修正を行うため。</li>
+          <li>Apple を通じて、広告削除パックの購入・復元を処理するため。</li>
+          <li>結果画像は、利用者が共有を選んだ場合にのみ共有するため。</li>
         </ul>
       </section>
 
       <section>
-        <h2>3. トラッキング（ATT）と広告の同意について</h2>
-        <p>本アプリは、広告配信の最適化のため、初回起動後に iOS の App Tracking Transparency（ATT）によるトラッキング許可ダイアログを表示します。</p>
-        <p>許可しない場合でも本アプリは問題なくプレイでき、パーソナライズされていない広告が表示されます。トラッキング設定は、いつでも iOS の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」から変更できます。</p>
-        <p>欧州経済領域（EEA）、英国、スイス、およびプライバシー関連法が適用される米国の州のユーザーには、広告を読み込む前に Google が提供する同意メッセージ（Google User Messaging Platform）を表示します。選択内容は、アプリ内の「設定」＞「プライバシー」＞「広告のプライバシー設定」からいつでも確認・変更できます。</p>
-        <p class="note">買い切りの「広告削除パック」をご購入いただいた場合、バナーおよびインタースティシャル広告は非表示となり、トラッキング許可ダイアログと同意メッセージも表示されなくなります。</p>
+        <h2>4. 端末の権限</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">権限</th><th scope="col">要求する場面</th><th scope="col">許可しない場合</th><th scope="col">変更方法</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>通知</td><td>本アプリでデイリーチャレンジの通知をオンにしたとき（現地時間 8:00 に送信）</td><td>デイリーのお知らせは届きません。それ以外の機能はすべて使えます。</td><td>iOS の「設定」＞「通知」＞「GRAZE BREAK」</td></tr>
+              <tr><td>App Tracking Transparency（ATT）</td><td>初回の「遊び方」を閉じた後、ホーム画面で 1 回だけ表示します。プレイ中には表示せず、広告削除パックの購入後は表示しません。</td><td>パーソナライズされていない広告を表示し、IDFA は使いません。ゲームは全機能を遊べます。</td><td>iOS の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」</td></tr>
+              <tr><td>Game Center へのサインイン</td><td>本アプリの起動時に Game Center への接続を試みます。未サインインの場合は、Apple のサインイン画面が表示されることがあります。</td><td>Game Center なしでも遊べます。スコアは端末に保存され、サインイン後に送信されます。</td><td>Game Center の設定、または iOS の「設定」からサインアウト</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>本アプリは、位置情報、カメラ、マイク、写真、連絡先、カレンダー、ヘルスケア、モーションの権限を要求しません。</p>
       </section>
 
       <section>
-        <h2>4. お子様のプライバシー</h2>
-        <p>本アプリは 13 歳未満のお子様を対象としたアプリではありません。保護者の方の同意なく 13 歳未満のお子様から意図的に個人情報を収集することはありません。</p>
+        <h2>5. データの保存場所と送信</h2>
+        <p><strong>端末内に保存されるもの：</strong>ゲームの進行状況、設定、中断したラン、Game Center に未送信のスコア、最後に確認した広告削除パックの購入状態。</p>
+        <p><strong>Apple が保存するもの：</strong>Game Center のスコアと、App Store の購入記録。</p>
+        <p><strong>開発者のサーバーへの送信：</strong>なし。開発者は本アプリのサーバーを運用していません。</p>
+        <p>Google、Unity、Apple へ送信される情報は 6 のとおりです。アプリを削除すると、端末内のデータは削除されます（10 参照）。</p>
       </section>
 
       <section>
-        <h2>5. プライバシーポリシーの変更</h2>
-        <p>法令の変更や本アプリの機能追加等に伴い、本ポリシーの内容を予告なく改定することがあります。重要な変更がある場合は本ページ上で公表します。</p>
+        <h2>6. 第三者サービスと外部送信</h2>
+        <p>本アプリは以下の第三者サービスを利用しています。各サービスは、その機能が動作したときに下表の情報を受け取ります。下表は電気通信事業法第 27 条の 12 に基づく表示です。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">送信先の事業者とサービス</th><th scope="col">送信される情報</th><th scope="col">利用目的</th><th scope="col">プライバシーポリシー</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Google LLC（米国）：Google AdMob（Google Mobile Ads SDK）および Google User Messaging Platform（同意管理）</td><td>広告識別子（トラッキング許可時のみ IDFA）、IDFV、IP アドレス、端末情報、広告の要求と操作、Google が推定するおおよその位置情報</td><td>広告の表示・測定、同意の管理</td><td><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a> ／ <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">広告での Google のデータ利用</a></td></tr>
+              <tr><td>Unity Technologies（米国）：Unity Ads（AdMob のメディエーション経由）</td><td>広告識別子、端末情報、IP アドレス、広告の要求と操作</td><td>バナー・インタースティシャル・リワード広告の表示</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity プライバシーポリシー</a></td></tr>
+              <tr><td>Google LLC（米国）：Firebase Analytics</td><td>アプリインスタンス ID、端末・OS 情報、国・言語、プレイと広告のイベント、購入の取引情報、ユーザープロパティ、トラッキング許可ダイアログの回答、IP アドレスから推定するおおよその位置情報、トラッキング許可時のみ IDFA</td><td>ゲームの遊ばれ方の把握、ゲームバランスの改善、不具合の発見・修正</td><td><a href="https://firebase.google.com/support/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Firebase のプライバシーとセキュリティ</a></td></tr>
+              <tr><td>Apple Inc.（米国）：Game Center</td><td>Game Center のプレイヤー ID、表示名、送信したスコア。フレンドのランキングでは Game Center のフレンドリストを利用します。</td><td>ランキングの表示とスコアの送信</td><td><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple プライバシーポリシー</a></td></tr>
+              <tr><td>Apple Inc.（米国）：App Store（StoreKit）</td><td>購入・復元の要求と取引情報</td><td>広告削除パックの購入・復元の処理</td><td><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple プライバシーポリシー</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>この送信を制限する方法：</strong></p>
+        <ul>
+          <li><strong>トラッキング：</strong>ATT の表示で「トラッキングを許可しない」を選ぶか、iOS の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」で GRAZE BREAK をオフにしてください。その場合 IDFA は使われず、広告はパーソナライズされません。</li>
+          <li><strong>広告の同意：</strong>同意が必要な地域では、アプリ内の「設定」＞「プライバシー」＞「広告のプライバシー設定」から選択内容を変更できます。この項目は該当する地域でのみ表示されます。</li>
+          <li><strong>分析：</strong>アプリ内に Firebase Analytics の送信を止める設定はありません。アプリを削除すると、その端末からの送信はすべて止まります。</li>
+          <li><strong>Game Center：</strong>Game Center にサインインしなければ、スコアは送信されません。サインインしなくてもプレイできます。</li>
+          <li><strong>広告：</strong>広告削除パックを購入すると、バナー・インタースティシャル・リワード広告がすべて表示されなくなります。</li>
+        </ul>
       </section>
 
       <section>
-        <h2>6. お問い合わせ</h2>
-        <p>本ポリシーや本アプリのプライバシーに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+        <h2>7. 第三者提供・委託・外国にある第三者</h2>
+        <p>法令に基づく場合を除き、開発者はお客様の情報を第三者に提供せず、販売もしません。開発者は情報の取り扱いを外部の委託先に委託していません。</p>
+        <p>Google LLC、Unity Technologies、Apple Inc. は 6 に記載のサービス提供者です。これらの事業者に送信された情報は、各社のプライバシーポリシーに基づいて取り扱われます。これらの事業者は米国にあり、送信された情報は通常、米国で取り扱われます。各社がデータセンターを置く他の国で取り扱われる場合もあります。</p>
+        <p>外国の個人情報保護制度については、個人情報保護委員会の外国制度調査ページ（<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" target="_blank" rel="noopener noreferrer">https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku</a>）をご覧ください。各社の安全管理措置は、6 に記載したプライバシーポリシーをご確認ください。</p>
+      </section>
+
+      <section>
+        <h2>8. トラッキング・広告</h2>
+        <ul>
+          <li>本アプリは、ATT のダイアログでトラッキングを許可した場合に限り、広告の配信・測定と、他社のアプリ・サイトをまたぐトラッキングのために広告識別子（IDFA）を使用します。</li>
+          <li>ダイアログへの回答前は、IDFA を使わずに広告を表示します。拒否した場合は IDFA を使わず、広告はパーソナライズされません。</li>
+          <li>欧州経済領域（EEA）、英国、スイス、およびプライバシー関連法が適用される米国の州では、広告を読み込む前に Google の同意メッセージを表示します。同意が必要な地域では、同意を得た後に限り広告を読み込みます。</li>
+          <li>バナー広告はメニュー画面とリザルト画面に表示します。インタースティシャル広告は、一定の条件のもとでリザルト画面から離れるときに表示する場合があります。リワード広告は任意で、コイン 2 倍、1 回復活、1 回引き直しのいずれかを得られます。</li>
+          <li>広告削除パックを購入すると、広告、トラッキング許可ダイアログ、同意メッセージは表示されなくなります。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>9. アプリ内課金</h2>
+        <p>本アプリのアプリ内課金は「広告削除パック」（商品 ID：jp.grazebreak.adfree、非消耗型の買い切り）の 1 点です。価格は税込みで、App Store の購入画面に表示されます。このパックは次の特典があります。</p>
+        <ul>
+          <li>バナー広告とインタースティシャル広告を非表示にします。</li>
+          <li>すべてのランで獲得コインを自動的に 2 倍にします。</li>
+          <li>通常モードの各ランで、広告を見ずに「1 回復活」と「レベルアップ引き直し」を 1 回ずつ使えるようにします。</li>
+        </ul>
+        <p>決済は Apple が処理します。本アプリも開発者も、クレジットカード番号などの決済情報を受け取りません。</p>
+        <p>購入を復元するには、アプリの「設定」の「購入を復元」を使用してください。同じ Apple ID でサインインしている端末であれば、どの端末でも復元できます。</p>
+        <p>本アプリは最後に確認した購入状態を端末内に保存するため、オフラインでも広告削除パックの特典が有効です。購入時には、購入・キャンセル・失敗のイベントを Firebase Analytics に送信します。購入が成功した場合は、取引情報（商品 ID、金額、通貨、取引に関する情報）も送信されます。</p>
+        <p>本アプリに定期購読や無料トライアルはありません。</p>
+      </section>
+
+      <section>
+        <h2>10. 保存期間・削除</h2>
+        <ul>
+          <li><strong>端末内のデータ</strong>（進行状況、設定、中断したラン、未送信のスコア）は、iPhone からアプリを削除すると削除されます。本アプリには個別にリセットする機能はありません。</li>
+          <li><strong>Game Center のスコアと Apple の購入記録</strong>は Apple が保持し、Apple の規定に従います。同じ Apple ID であれば、広告削除パックは復元できます。</li>
+          <li><strong>分析と広告のデータ</strong>は Google と Unity が各社の規定に従って保持します。開発者はそれらのサービス上の個別の記録を削除できません。</li>
+          <li>本アプリにはアカウントがないため、削除すべきアカウントはありません。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>11. 安全管理措置</h2>
+        <p>本アプリは個人が開発・運営しています。以下の措置は、この体制に合わせたものです。</p>
+        <ul>
+          <li><strong>組織的：</strong>開発者アカウントと分析コンソールは開発者本人のみが管理します。</li>
+          <li><strong>人的：</strong>開発者アカウントのログイン情報を、第三者と共有しません。</li>
+          <li><strong>物理的：</strong>開発者が使用する端末は、端末のロックで保護しています。</li>
+          <li><strong>技術的：</strong>端末内のデータは iOS のアプリのサンドボックスで保護されます。Google、Unity、Apple、Firebase との通信は、各社の SDK やサービスを通じて暗号化された接続で行われます。</li>
+          <li><strong>外的環境：</strong>Google、Unity、Apple については、6 に記載したプライバシーポリシーの安全管理措置に従います。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>12. 開示等の請求</h2>
+        <p>次の請求を受け付けます。</p>
+        <ul>
+          <li>利用目的の通知</li>
+          <li>第三者提供の記録を含む開示</li>
+          <li>訂正・追加・削除</li>
+          <li>利用の停止または消去</li>
+          <li>第三者への提供の停止</li>
+        </ul>
+        <p>請求は kyoshihara0411@gmail.com 宛てにメールでお送りください。開発者は本人確認を行ったうえで、遅滞なく回答します。手数料はかかりません。</p>
+        <p>ゲームの進行状況と設定は端末内にのみ保存されるため、開発者はこれらを保有していません。そのため、開示や訂正の対象にはなりません。本アプリには、これらのデータを確認・消去する画面はありません。アプリを削除すると消去されます。</p>
+      </section>
+
+      <section>
+        <h2>13. お子様の利用</h2>
+        <p>本アプリは 13 歳未満の方を対象としておらず、13 歳未満の方の個人情報を意図的に収集することはありません。13 歳未満の方は、保護者の同意を得たうえでご利用ください。保護者の同意なく 13 歳未満の方の個人情報を収集していたことが分かった場合は、速やかに削除します。</p>
+      </section>
+
+      <section>
+        <h2>14. ポリシーの変更</h2>
+        <p>法令や本アプリの変更に伴い、本ポリシーを改定することがあります。改定後の内容は本ページに掲載した時点で効力を持ち、「最終更新日」を改めて表示します。重要な変更は本ページで告知し、必要に応じて App Store のリリースノートでも案内します。</p>
+      </section>
+
+      <section>
+        <h2>15. お問い合わせ・苦情窓口</h2>
         <p>
-          開発者：GRAZE BREAK 開発チーム<br />
-          連絡先：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a>
+          事業者：kizuna yoshihara<br />
+          住所：請求があった場合に遅滞なく開示します<br />
+          メール：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a>
         </p>
+        <p>個人情報に関するご質問や苦情も、同じメールアドレスで受け付けます。</p>
       </section>
+
+      <section>
+        <h2>16. 利用規約・購入条件</h2>
+        <ul>
+          <li>本アプリは、個人的かつ非営利の娯楽を目的としています。本アプリのリバースエンジニアリング、改変、再配布や、本アプリ・Game Center の運営を妨げる行為は禁止します。</li>
+          <li>本アプリは現状有姿で提供します。中断や不具合がないことは保証しません。</li>
+          <li>広告削除パックは、Apple ID に紐づく買い切りの非消耗型商品です。同じ Apple ID でサインインした端末で復元できます。</li>
+          <li>返金は Apple の規約と手続に従います。</li>
+          <li>広告は第三者の広告ネットワークから配信されます。広告の内容や、広告からリンクされたサイトについて、開発者は責任を負いません。</li>
+          <li>本規約は 14 に従って変更することがあります。本規約は日本法に準拠します。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>17. 特定商取引法に基づく表記</h2>
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              <tr><th scope="row">販売事業者</th><td>kizuna yoshihara</td></tr>
+              <tr><th scope="row">運営責任者</th><td>kizuna yoshihara</td></tr>
+              <tr><th scope="row">所在地・電話番号</th><td>請求があった場合に遅滞なく開示します</td></tr>
+              <tr><th scope="row">メールアドレス</th><td><a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></td></tr>
+              <tr><th scope="row">販売価格</th><td>広告削除パック：買い切り。価格は税込みで、App Store の購入画面に表示される金額です。</td></tr>
+              <tr><th scope="row">追加負担</th><td>アプリ内での追加費用はありません。通信料はお客様のご負担です。</td></tr>
+              <tr><th scope="row">支払方法・時期</th><td>購入を確定したときに、Apple ID に登録された支払方法で支払います。</td></tr>
+              <tr><th scope="row">提供時期</th><td>決済が完了した後、直ちに提供します。</td></tr>
+              <tr><th scope="row">返品・キャンセル</th><td>デジタルコンテンツのため、購入確定後の取消し・返品は原則としてできません。返金は Apple の規約と手続に従います。</td></tr>
+              <tr><th scope="row">自動更新・解約方法</th><td>該当しません。広告削除パックは自動更新のない買い切りです。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="issued">制定日：2026年11月23日 ／ 最終改定日：2026年12月14日</p>
     </div>
 
     <footer data-lang="en">
-      <a href="./index.html?lang=en">Home</a>
-      <a href="./support.html?lang=en">Support</a>
-      <a href="./privacy.html?lang=en">Privacy Policy</a>
+      <a href="../../apps/grazebreak/">Product page</a>
+      <a href="mailto:kyoshihara0411@gmail.com">Contact</a>
+      <a href="../../">Kizuna Apps</a>
     </footer>
     <footer data-lang="ja">
-      <a href="./index.html?lang=ja">トップ</a>
-      <a href="./support.html?lang=ja">サポート</a>
-      <a href="./privacy.html?lang=ja">プライバシーポリシー</a>
+      <a href="../../apps/grazebreak/">製品ページ</a>
+      <a href="mailto:kyoshihara0411@gmail.com">お問い合わせ</a>
+      <a href="../../">Kizuna Apps</a>
     </footer>
   </main>
   <script>

@@ -48,3 +48,51 @@ ASO、AppStoreReleaseTemplate、firebase-ad、各 `Store`・スクリーンシ�
 2. アカウントを作成できる ESWriter、TabiPlot、Yohaku、Zaikoff（旧版）、われっと、DorePay は、アプリ内の削除開始導線と公開の削除案内URLを実装・検証すること。
 3. App Store ConnectのApp Privacy、Google PlayのData safety、ATT、各OS権限の直前説明を、実際に組み込むSDK・リリースビルドに合わせて更新すること。
 4. 広告SDK・分析SDK・認証／クラウドの追加・削除時は、`policy.html` と該当ストア申告を同一リリースで更新すること。
+
+---
+
+## 2026-12-14 再監査（App Store 配信中アプリ）
+
+App Store（販売者 kizuna yoshihara）で配信中の13本について、配信中バージョンのコードと照合し、各 `products/<slug>/` のポリシーを全面改訂した。各ページは、個人情報保護法の公表事項（事業者、利用目的、開示等の手続、安全管理措置、苦情窓口、外国にある第三者）、電気通信事業法の外部送信規律（送信先・情報・目的の表）、App Store 審査ガイドライン 5.1.1 に沿った15項目構成。
+
+| アプリ | 照合した版 | 主な外部送信 | 課金 | ページ |
+|---|---|---|---|---|
+| DorePay | 2.1.0 | Firebase（Analytics・Messaging）、AdMob・Unity Ads・UMP、Supabase、MapKit、Tally | 月額・年額 | `products/dorepay/` |
+| 合格ログ | 1.1.0（Swift版・未コミットの作業ツリー） | Firebase Analytics、AdMob（Unity・AppLovin・Meta メディエーション）・UMP、Tally | 月額・年額・買い切り | `products/goukaku-log/` |
+| KasaCat | 1.1.1（`ffc11a5`） | WeatherKit・MapKit、Tally | なし | `products/kasacat/` |
+| わすれな | 1.1.1（`c9f3aba`） | Firebase Analytics、AdMob | 買い切り・月額 | `products/wasurena/` |
+| TabiPlot | 1.3.0（Swift版） | Firebase（匿名認証・Firestore・Storage・Functions・Analytics 等）、AdMob | なし | `products/tabiplot/` |
+| 集中の木 - ZenTree | 1.0（旧 Expo 版） | なし（広告SDKは同梱のみで未使用） | なし | `products/zentree/` |
+| 就活マネージャー | 1.2（`8948d02`） | Firebase Analytics、AdMob、Tally | なし | `products/syukatu-kanri/` |
+| 晴れ日和 | 1.0.1 | Firebase（Firestore・Analytics）、Tally | なし | `products/haretenki/` |
+| Zaikoff | 1.0（`89b3b9b`） | Amazon（リンク遷移）、Tally | なし | `products/zaikoff/privacy-policy.html` |
+| ReadingLog | 1.0.1（Swift版） | Google Books API、AdMob | なし（旧ページの課金記載を削除） | `products/readinglog/` |
+| TomeLog | 1.0 | MapKit・CLGeocoder | なし | `products/tomelog/` |
+| SubscriptionManager | 1.0（`6938b07`） | iCloud（手動バックアップ）、ExchangeRate-API、Tally | なし | `products/subscription/` |
+| GRAZE BREAK | 1.1.0 | Firebase Analytics、AdMob・Unity Ads・UMP、Game Center | 広告非表示（買い切り） | `products/grazebreak/` |
+
+App Store 以外（Google Play、Web）で一般公開済みのプロダクトは確認されなかった（公開前のプロダクトは `policy.html` に「公開準備中」として掲載）。
+
+### サイト側で同時に直したこと
+
+- アプリ内リンクの転送元（`DorePay/` `KasaCat/` `HareTenki/` `TomeLog/` `ZenTree/` `goukaku-log/` `reading-log/` `syukatu-kanri/` `tabiPlot/` `wasurena/` の `index.html`、`ZenTree/index_en.html`）に残っていた旧規約・旧特商法の本文を削除し、正本への転送ページに置き換えた。
+- `policy.html` がトップへ自動転送されていたため、各ページから「通信販売に関する表示」へ到達できなかった。製品ポリシーの一覧と共通の特商法表記を載せたページに改めた。
+- サポートページ：`DorePay/support.html`・`goukaku-log/support.html` の存在しない「アカウント削除」案内、`ZenTree/support.html` の合格ログの内容を修正した。
+- `DorePay/home.html` の「個人情報を外部サーバーに送信しない」を、広告・分析の送信と矛盾しない表現に修正した。
+- `showcase/data.js` と `apps/<slug>/` で、配信中の7本（合格ログ、KasaCat、わすれな、ZenTree、晴れ日和、Zaikoff、SubscriptionManager）を「App Storeで配信中」に更新した。
+
+### アプリ側で対応が必要な事項
+
+| 重要度 | 対象 | 内容 |
+|---|---|---|
+| 高 | 全13本 | App Store Connect の「App のプライバシー」申告を、改訂後のポリシーと照合する（申告内容はリポジトリに記録がない）。 |
+| 高 | DorePay・わすれな・TabiPlot・就活マネージャー・ReadingLog・TomeLog・SubscriptionManager・KasaCat・GRAZE BREAK | アプリ本体の `PrivacyInfo.xcprivacy` が無い（UserDefaults 等の理由付きAPIを使用）。晴れ日和は収集データ種別が空、合格ログは宣言と実装がずれている。 |
+| 高 | わすれな・TabiPlot・就活マネージャー・ReadingLog | AdMob を配信しているが UMP（EEA・英国の同意取得）が無い。合格ログ・GRAZE BREAK は Firebase Analytics が同意前に開始される。 |
+| 高 | TabiPlot | 旅行を削除してもサーバー上の共有データが消えない（`softDeleteTrip` 未呼出）。匿名アカウントの削除導線が無い。 |
+| 高 | GRAZE BREAK | アプリ内にプライバシーポリシーへのリンクが無い（ガイドライン 5.1.1(i)）。 |
+| 高 | TomeLog | `docs/store_app-store-info.md` のポリシー・サポートURLがプレースホルダ（`tomememo.example.com`）。App Store Connect の登録値を確認する。 |
+| 中 | DorePay | 位置情報の許可文言「端末の外に送信しません」が、MapKit へ検索座標を送る実装と矛盾する。検索履歴の削除UIが無い。 |
+| 中 | Zaikoff | リポジトリの bundle ID が `com.zaikoff.app`、App Store は `com.kizuna0411.zaikoff`。 |
+| 中 | ReadingLog | ATT を要求しないのに `NSUserTrackingUsageDescription` が残っている。 |
+| 中 | 未リリース版 | KasaCat 1.1.2、Zaikoff 1.1.0、SubscriptionManager、TomeLog、ZenTree 2.0.0 は Firebase 等の追加を予定・作業中。出荷と同時にポリシーと App Privacy 申告を更新する。 |
+| 低 | `showcase/data.js` | ZenTree（1.0 に通知機能なし）と TomeLog（1.0 に通知機能なし）の紹介文に「通知」がある。 |

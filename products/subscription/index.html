@@ -1,1 +1,256 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Subscription | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>Subscription</h1><p>最終更新日：2026年7月31日</p><h2>取得・利用する情報</h2><p>利用者が入力する契約名、料金、更新日、通貨、メモおよび通知設定を端末内に保存し、必要に応じてCloudKitで利用者のiCloudアカウントへバックアップします。通知は端末上で予約します。</p><h2>外部サービス</h2><p>為替レート取得時には通信先にIPアドレス等の通常の通信記録が送信されます。広告・行動分析・アプリ内課金は利用しません。お問い合わせは <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SubscriptionManager - サブスク管理のプライバシーポリシーです。">
+  <title>SubscriptionManager - サブスク管理 | プライバシーポリシー</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>SubscriptionManager - サブスク管理 プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年8月18日　最終改定日：2026年12月14日</p>
+    <p>本プライバシーポリシーは、kizuna yoshihara（以下「当方」）が提供する iOS アプリ「SubscriptionManager - サブスク管理」（英語名：SubscriptionManager: Renewals、以下「本アプリ」）における、情報の取扱いについて定めたものです。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#data">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#third-party">外部送信・第三者サービス</a></li>
+        <li><a href="#transfer">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#tracking">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#disclosure">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">プライバシーポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本ポリシーは、次の対象に適用します。</p>
+      <ul>
+        <li>アプリ名：SubscriptionManager - サブスク管理（App Store 表示名）</li>
+        <li>対象：iOS 向けアプリ「本アプリ」（App Store で配信するバージョン 1.0 以降）</li>
+        <li>事業者：kizuna yoshihara（個人開発）</li>
+      </ul>
+    </section>
+
+    <section id="data">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリは、次の情報を取得または保存します。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">具体的な項目</th>
+              <th scope="col">取得方法・タイミング</th>
+              <th scope="col">保存場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>入力データ（契約情報）</td>
+              <td>サービス名、料金、通貨、請求周期、次回支払日、カテゴリ、アイコン・表示色、メモ、通知の日数設定、契約の有効・停止の状態</td>
+              <td>利用者が入力・編集したとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>履歴データ</td>
+              <td>支払い履歴（円換算レートを含む）、通知履歴、契約の編集履歴</td>
+              <td>支払日の到来、通知の表示、契約の編集に応じて本アプリが自動で作成</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>設定情報</td>
+              <td>表示通貨、月間予算、通知・サウンド・振動の設定、表示言語、為替レートおよびその更新日時</td>
+              <td>利用者が設定したとき、為替レートを更新したとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>iCloud バックアップデータ</td>
+              <td>上記の入力データ・履歴データ・設定情報をまとめた1つのファイル</td>
+              <td>利用者が「iCloudへバックアップ」を実行したとき</td>
+              <td>利用者ご自身の iCloud（CloudKit のプライベートデータベース）</td>
+            </tr>
+            <tr>
+              <td>通知の許可状態</td>
+              <td>通知を許可したかどうか</td>
+              <td>通知の許可を求めたとき</td>
+              <td>端末内（iOS が管理）</td>
+            </tr>
+            <tr>
+              <td>為替レート取得時の通信情報</td>
+              <td>IPアドレス、リクエストの日時等の通常の通信情報</td>
+              <td>為替レートを取得するとき（外部サービスへの送信。詳細は第6項）</td>
+              <td>当方では保存しません</td>
+            </tr>
+            <tr>
+              <td>お問い合わせ内容</td>
+              <td>お問い合わせフォームに入力された内容（お名前・メールアドレス等を含む場合があります）</td>
+              <td>利用者がフォームから送信したとき</td>
+              <td>当方が受け取った後はメール等で保管し、フォームの運営事業者でも保存されます（第6項）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>本アプリは、次の情報を取得しません。</p>
+      <ul>
+        <li>氏名、住所、電話番号、連絡先（アドレス帳）、位置情報、写真・カメラの映像、マイクの音声</li>
+        <li>広告識別子（IDFA）、利用状況の分析データ、クラッシュ情報の外部送信</li>
+        <li>クレジットカード番号等の決済情報（決済は Apple が行い、当方は受け取りません）</li>
+        <li>アカウント登録に必要な情報（本アプリはアカウント登録を必要としません）</li>
+      </ul>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <p>取得した情報は、次の目的のためにのみ利用します。</p>
+      <ul>
+        <li>契約の一覧表示、次回支払日の管理、月額換算、統計・カレンダー表示など、本アプリの機能を提供するため</li>
+        <li>支払日・更新日の前に通知を予約し、表示するため</li>
+        <li>為替レートを取得し、外貨建ての料金を円に換算するため</li>
+        <li>iCloud バックアップの作成および復元のため</li>
+        <li>お問い合わせへの回答、および不具合の調査のため</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <ul>
+        <li><strong>通知</strong>：契約の支払日・更新日の前に、端末上で通知を表示するために使用します。許可しない場合、通知は届きませんが、その他の機能は利用できます。許可は iOS の「設定」から変更できます。本アプリの設定画面からも、iOS の設定画面を開けます。</li>
+        <li><strong>iCloud</strong>：本アプリ専用の権限ダイアログはありません。iCloud にサインインしている場合にのみ、iCloud バックアップの作成と復元が利用できます。iCloud の利用を停止すると、バックアップは利用できなくなります。</li>
+        <li>写真、カメラ、連絡先、位置情報、マイク、Face ID、トラッキングの許可は求めません。</li>
+      </ul>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <ul>
+        <li>入力データ、履歴データ、設定情報は、利用者の端末内に保存されます。iCloud との自動同期は行いません。</li>
+        <li>iCloud バックアップは、利用者が手動で作成したときにのみ、利用者ご自身の iCloud に保存されます。当方はこのデータを閲覧できません。</li>
+        <li>当方が運営するサーバーへ、利用者の契約データや履歴データを送信・保存することはありません。</li>
+        <li>表示通貨の換算に使う為替レートは、第6項の為替レート提供サービスから取得します。この通信には契約データは含まれません。</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは、次の外部サービスと通信します。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">送信先</th>
+              <th scope="col">送信される情報</th>
+              <th scope="col">利用目的</th>
+              <th scope="col">送信先のプライバシーポリシー・オプトアウト</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>open.er-api.com（為替レート提供サービス）</td>
+              <td>IPアドレス、リクエストの日時等の通常の通信情報。契約データは送信しません。</td>
+              <td>為替レートの取得（外貨建ての料金の円換算）</td>
+              <td><a href="https://www.exchangerate-api.com/terms" rel="noopener noreferrer">ExchangeRate-API 利用規約・プライバシー</a>。現在のバージョンでは、為替レートの取得を利用者が停止する設定はありません。</td>
+            </tr>
+            <tr>
+              <td>Apple（iCloud / CloudKit）</td>
+              <td>利用者が作成した iCloud バックアップデータ</td>
+              <td>利用者ご自身の iCloud への iCloud バックアップの保存・復元</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a>。iCloud の利用を停止するか、バックアップ操作を行わなければ送信されません。</td>
+            </tr>
+            <tr>
+              <td>Tally（お問い合わせフォーム）</td>
+              <td>利用者がフォームに入力した内容</td>
+              <td>お問い合わせへの回答</td>
+              <td><a href="https://tally.so/help/privacy-policy" rel="noopener noreferrer">Tally プライバシーポリシー</a>。フォームを送信しなければ送信されません。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>本アプリは、広告、行動分析、クラッシュ収集のための外部サービスを利用していません。</p>
+    </section>
+
+    <section id="transfer">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <ul>
+        <li>法令に基づく場合を除き、利用者の同意なく、取得した情報を第三者に提供することはありません。</li>
+        <li>第6項の外部サービスは、本アプリの機能を提供するために、それぞれの範囲で情報を受け取ります。</li>
+        <li>第6項の Apple（iCloud）の運営事業者は米国に所在するため、iCloud バックアップデータは米国にある事業者の設備に保存される場合があります。お問い合わせフォームの Tally の運営事業者（Tally B.V.）はベルギー（EU）に所在し、EU の一般データ保護規則（GDPR）の適用を受けます。為替レート取得時の通信記録の取扱いは、提供事業者のポリシーをご確認ください。</li>
+        <li>米国の個人情報の保護制度については、個人情報保護委員会の<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">外国制度の調査ページ</a>をご覧ください。事業者の措置は、第6項の各社のプライバシーポリシーに記載されています。</li>
+      </ul>
+    </section>
+
+    <section id="tracking">
+      <h2>8. トラッキング・広告</h2>
+      <p>本アプリは、ユーザーを追跡するトラッキングや、広告のためのデータ利用を行いません。App Tracking Transparency の許可も求めません。広告 SDK および広告の同意管理（UMP）は使用していません。</p>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリは、現在のバージョンでアプリ内課金を提供していません。購入情報を当方が取得することはありません。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li><strong>端末内のデータ</strong>：契約および履歴は、本アプリ内で個別に削除できます。本アプリをアンインストールすると、端末内のデータは削除されます。</li>
+        <li><strong>iCloud バックアップ</strong>：本アプリは、作成したバックアップのうち新しいものから30件を保持し、それより古いバックアップを自動で削除します。不要になったバックアップは、iOS の「設定」から iCloud のストレージを管理する画面で削除できます。</li>
+        <li><strong>お問い合わせ内容</strong>：当方は、お問い合わせへの対応に必要な期間保管し、不要になった時点で削除します。フォームの運営事業者における保存期間は、同社の規定に従います。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <ul>
+        <li><strong>組織的・人的</strong>：個人開発のため、情報の取扱いは開発者本人のみが行います。</li>
+        <li><strong>物理的</strong>：当方は利用者のデータを保有しないため、サーバー設備を持ちません。端末内のデータは iOS のアプリ領域に保存されます。</li>
+        <li><strong>技術的</strong>：端末内のデータは iOS のアプリ領域に限定して保存されます。iCloud バックアップは、利用者ご自身の iCloud アカウントに保存され、Apple のサービスの安全管理措置に従います。</li>
+        <li><strong>外的環境</strong>：外部サービスは第6項に記載のとおりです。各社の安全管理措置は各社のプライバシーポリシーに従います。</li>
+      </ul>
+    </section>
+
+    <section id="disclosure">
+      <h2>12. 開示等の請求</h2>
+      <p>利用者は、当方が保有する個人情報について、次の請求を行うことができます。</p>
+      <ul>
+        <li>利用目的の通知、開示（第三者提供記録を含みます）</li>
+        <li>訂正、追加、削除</li>
+        <li>利用停止、消去、第三者提供の停止</li>
+      </ul>
+      <p>請求は、下記のメールアドレスで受け付けます。ご本人であることを確認のうえ対応します。手数料は無料です。</p>
+      <p>端末内にのみ保存される情報は、当方が保有していません。契約・履歴の確認、修正、削除は、本アプリ内で行ってください。iCloud バックアップの内容も、当方は取得できません。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>未成年の方が本アプリを利用する場合は、保護者の同意のもとでご利用ください。本アプリは13歳未満の方を主な対象としていません。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. プライバシーポリシーの変更</h2>
+      <p>本ポリシーの内容は、法令の改正や機能の変更に応じて改定することがあります。改定した場合は、本ページに掲載し、「最終改定日」を更新します。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li>事業者名：kizuna yoshihara</li>
+        <li>住所：請求があった場合に遅滞なく開示します。</li>
+        <li>メールアドレス：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+        <li>本アプリ内の「お問い合わせフォーム」からもご連絡いただけます。</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

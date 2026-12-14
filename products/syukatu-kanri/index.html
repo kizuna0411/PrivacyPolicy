@@ -1,13 +1,213 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>就活管理 | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>就活マネージャー（就活管理）プライバシーポリシー</h1><p>最終更新日：2026年12月3日</p>
-<h2>端末に保存する情報</h2>
-<p>応募先、選考、予定、メモなどの入力内容は端末内に保存し、当方のサーバーへ送信しません。企業マイページのID・パスワードは端末のKeychainに保存し、同じく当方のサーバーへ送信しません。Keychainの情報は、アプリを削除しても端末に残る場合があります。削除するには、アプリの削除前に、アプリ内で企業を削除するか「すべてのデータを削除」を実行してください。</p>
-<h2>端末の機能の利用</h2>
-<ul>
-<li>通知：許可された場合に、締切のお知らせを端末内で作成して表示します。企業名を表示しない設定もできます。</li>
-<li>カレンダー：許可され、同期をオンにした場合に、選考の予定を端末のカレンダーへ登録・更新・削除します。カレンダーをiCloud等で同期している場合、予定はそのサービスにも保存されます。</li>
-<li>Face ID・Touch ID・パスコード：パスワードの表示・コピー前の本人確認に利用します。認証はiOSが行い、生体情報をアプリが取得することはありません。</li>
-</ul>
-<h2>外部サービス</h2>
-<p>利用状況の分析にFirebase Analytics、広告の配信にGoogle AdMobを利用しており、端末情報、広告識別子、画面の表示や操作の記録などがGoogleに送信される場合があります。操作の記録には、選考の状態・結果と、あらかじめ用意した業界名・ステップ名が含まれることがあります。企業名、メモ、ID、パスワード、ご自身で入力した業界名・ステップ名は、バージョン1.2以降、分析の記録に含めません。広告目的のトラッキングは、iOSの許可を得た場合に限ります。詳しくは<a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>をご確認ください。</p>
-<h2>お問い合わせ</h2>
-<p><a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="就活マネージャー（就活管理）のプライバシーポリシーです。">
+  <title>就活マネージャー | プライバシーポリシー</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>就活マネージャー（就活管理）プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年3月26日　最終改定日：2026年12月14日</p>
+    <p>就活マネージャー（就活管理）（以下「本アプリ」）は、応募企業、選考ステップ、締切、予定などを端末内で管理するiOSアプリです。本ポリシーは、本アプリがどのような情報を取得し、どのように利用・保存・送信するかを説明します。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#collect">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#external">外部送信・第三者サービス</a></li>
+        <li><a href="#third-party">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#tracking">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#disclosure">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">ポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <ul>
+        <li>アプリ名：就活マネージャー（App Store 表示名：就活マネージャー - 選考状況と締切を一括管理）</li>
+        <li>対象：iOS版の本アプリ。ホーム画面ウィジェットなどの付随機能を含みます。</li>
+        <li>事業者：kizuna yoshihara（個人開発）</li>
+      </ul>
+      <p>本アプリは、利用者の入力内容を当方が運営するサーバーへ送信する仕組みを持ちません。外部へ送信されるのは、後述「6. 外部送信・第三者サービス」の分析・広告に関する情報と、利用者ご自身がお問い合わせフォームに入力して送信した内容のみです。</p>
+    </section>
+
+    <section id="collect">
+      <h2>2. 取得する情報</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">区分</th><th scope="col">具体的な項目</th><th scope="col">取得方法・タイミング</th><th scope="col">保存場所</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">企業情報</th><td>企業名、業界、志望度、選考状況、企業サイトのURL、メモ、次にやること（期限を含む）</td><td>利用者が入力したとき</td><td>端末内</td></tr>
+          <tr><th scope="row">選考ステップ</th><td>ステップ名（ESや面接など。独自の名称も可）、締切日時、結果（合格・不合格・未定）</td><td>利用者が入力したとき</td><td>端末内</td></tr>
+          <tr><th scope="row">マイページ情報</th><td>企業マイページのIDとパスワード</td><td>利用者が入力したとき</td><td>端末内のKeychain（iOSの資格情報保管領域）</td></tr>
+          <tr><th scope="row">設定情報</th><td>通知の設定（オン・オフ、タイミング、時刻、企業名の表示）、カレンダー同期の設定、業界一覧</td><td>設定画面で変更したとき</td><td>端末内</td></tr>
+          <tr><th scope="row">カレンダーの情報</th><td>同期先に選んだカレンダーの一覧、アプリが作成した予定（タイトル、締切日時、メモ）</td><td>カレンダー同期をオンにし、権限を許可したとき</td><td>端末内のカレンダー。iCloud等でカレンダーを同期している場合は、そのサービスにも保存されます</td></tr>
+          <tr><th scope="row">通知の情報</th><td>通知の許可状態、締切通知の内容</td><td>通知を許可したとき</td><td>端末内</td></tr>
+          <tr><th scope="row">広告識別子（IDFA）</th><td>端末の広告識別子</td><td>iOSのトラッキング許可で「許可」を選んだ場合のみ</td><td>Google（広告SDK）が利用します。6を参照</td></tr>
+          <tr><th scope="row">自動的に取得される情報</th><td>端末の機種、OSのバージョン、アプリのバージョン、言語・地域の設定、アプリインスタンスID、通信時のIPアドレス</td><td>Firebase Analytics・Google Mobile Ads SDKが通信時に取得</td><td>Google（外部送信）。6を参照</td></tr>
+          <tr><th scope="row">利用状況</th><td>画面の表示、企業の追加・削除、選考状況の変更、ステップの追加、結果の入力、カレンダー連携の実行（記録の詳細は6を参照）</td><td>各操作の実行時</td><td>Google（外部送信）。6を参照</td></tr>
+          <tr><th scope="row">購入情報</th><td>該当しません（アプリ内課金はありません）</td><td>―</td><td>―</td></tr>
+          <tr><th scope="row">クラッシュ情報</th><td>当方はクラッシュ情報を送信する仕組みを組み込んでいません</td><td>―</td><td>―</td></tr>
+        </tbody>
+      </table></div>
+      <p><strong>取得しない情報</strong>：氏名、住所、電話番号、生年月日、位置情報、連絡先、写真、マイク、クレジットカード等の決済情報、健康情報。本アプリにはアカウント登録（ログイン）機能はありません。お問い合わせを除き、メールアドレスも取得しません。</p>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <ul>
+        <li>応募企業、選考ステップ、締切、予定の管理と、締切通知・ホーム画面ウィジェット・カレンダー同期の提供（これらは端末内で処理されます）。</li>
+        <li>マイページのIDとパスワードの保管と、利用者ご本人による表示・コピー。</li>
+        <li>アプリの利用状況の分析と機能改善（Firebase Analytics）。</li>
+        <li>広告の表示、配信、効果測定、不正防止（Google Mobile Ads SDK）。iOSのトラッキング許可を得た場合は、関連性の高い広告の表示に広告識別子を利用します。</li>
+        <li>お問い合わせへの回答（お問い合わせフォームを利用した場合）。</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <p>本アプリが要求する権限と、その取り扱いは次のとおりです。要求しない権限（位置情報、写真、カメラ、連絡先、マイクなど）はありません。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">権限</th><th scope="col">使う場面</th><th scope="col">許可しない場合</th><th scope="col">撤回・変更</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">カレンダー（フルアクセス）</th><td>設定でカレンダー同期をオンにしたとき。選考ステップの締切を、選んだカレンダーに登録・更新・削除します。既存の予定を読み取る処理はありません。</td><td>カレンダー同期は使えません。企業・選考の管理は引き続き利用できます。</td><td>本アプリの設定で同期をオフにするか、iOSの設定でカレンダーへのアクセスをオフにできます。</td></tr>
+          <tr><th scope="row">通知</th><td>締切を設定したとき、または通知設定で「締切を通知」をオンにしたとき。締切の前に、端末内で通知を作成して表示します。</td><td>締切の通知は届きません。アプリ内の締切表示は引き続き利用できます。</td><td>iOSの設定で本アプリの通知をオフにできます。</td></tr>
+          <tr><th scope="row">Face ID・Touch ID・パスコード</th><td>企業のマイページのパスワードを表示・コピーするとき、本人確認に使います。認証はiOSが行い、生体情報が本アプリに渡されることはありません。</td><td>確認できないため、パスワードは表示・コピーされません。パスコードを設定していない端末では、確認を行わずに表示します。</td><td>iOSの「Face IDとパスコード」の設定で、本アプリによる利用を確認・変更できます。</td></tr>
+          <tr><th scope="row">トラッキング（ATT）</th><td>初回起動後に表示される確認画面で、広告目的のトラッキングの許可を求めます。</td><td>広告識別子は利用せず、関連性の高い広告は表示されません。アプリの機能は変わりません。</td><td>iOSの設定の「プライバシーとセキュリティ」→「トラッキング」で、本アプリの許可をオフにできます。</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <ul>
+        <li><strong>端末内</strong>：企業、選考ステップ、メモ、設定は端末内のアプリ領域に保存されます。ホーム画面ウィジェットに表示する締切情報は、端末内のアプリ間共有領域に保存されます。</li>
+        <li><strong>Keychain</strong>：マイページのIDとパスワードは、iOSのKeychainに保存されます。</li>
+        <li><strong>カレンダー</strong>：同期した予定はiOSのカレンダーに保存されます。カレンダーをiCloud等で同期している場合は、そのサービスにも保存されます。</li>
+        <li><strong>iCloud</strong>：本アプリはアプリのデータをiCloudへ同期しません。</li>
+        <li><strong>当方のサーバー</strong>：入力内容、マイページのIDとパスワードを、当方のサーバーへ送信しません。当方はこれらのデータを受け取っていません。</li>
+        <li><strong>外部へ送信されるもの</strong>：後述「6. 外部送信・第三者サービス」に記載した分析・広告に関する情報のみです。</li>
+      </ul>
+    </section>
+
+    <section id="external">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは次の外部サービスを利用しています。外部へ送信される情報は下表のとおりです。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">送信先（事業者・サービス）</th><th scope="col">送信される情報</th><th scope="col">利用目的</th><th scope="col">送信先のプライバシーポリシー</th><th scope="col">オプトアウト方法</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row">Google LLC（Firebase Analytics）</th>
+            <td>端末の機種、OSのバージョン、アプリのバージョン、言語・地域の設定、アプリインスタンスID、通信時のIPアドレス、画面名、分析イベント（企業の追加・削除、選考状況の変更、選考ステップの追加、選考結果の入力、カレンダー連携の実行）。企業名、メモ、マイページのIDとパスワードは含みません。選考ステップ名と業界名は、あらかじめ用意された名称のみを記録し、ご自身で作成した名称は「custom」と記録します。</td>
+            <td>アプリの利用状況の分析と機能改善</td>
+            <td><a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener noreferrer">Firebaseのプライバシー</a>／<a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Googleのプライバシーポリシー</a></td>
+            <td>本アプリ内に分析を停止する設定はありません。アプリを使用しないことで、送信を避けられます。</td>
+          </tr>
+          <tr>
+            <th scope="row">Google LLC（Google Mobile Ads SDK／AdMob）</th>
+            <td>広告識別子（iOSのトラッキングを許可した場合のみ）、端末情報（機種、OSのバージョン、画面サイズ、言語など）、通信時のIPアドレス、広告の表示・クリックなどの記録</td>
+            <td>広告の表示、配信、効果測定、不正防止</td>
+            <td><a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Googleのプライバシーポリシー</a>／<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener noreferrer">広告での Google のデータ利用</a></td>
+            <td>iOSの設定の「トラッキング」で、本アプリの許可をオフにすると、広告識別子は利用されず、関連性の高い広告は表示されません。</td>
+          </tr>
+          <tr>
+            <th scope="row">Tally（お問い合わせフォーム）</th>
+            <td>利用者ご自身がフォームに入力し、送信した内容のみ。本アプリが自動で送信する情報はありません。</td>
+            <td>お問い合わせへの回答</td>
+            <td><a href="https://tally.so/help/privacy-policy" rel="noopener noreferrer">Tally プライバシーポリシー</a></td>
+            <td>フォームを送信しなければ、情報は送られません。</td>
+          </tr>
+        </tbody>
+      </table></div>
+      <p>分析イベントのうち、選考ステップ名と業界名は、あらかじめ用意された名称のみを記録します。ご自身で入力した業界名・ステップ名、企業名、メモ、マイページのIDとパスワードは、バージョン1.2以降、分析の記録に含めません。バージョン1.1で送信された分析の記録には、ご自身で入力した業界名・ステップ名が含まれていた場合があります。</p>
+      <p>企業情報のURLを開いた場合は、その企業のウェブサイトに対して通信が行われ、そのサイトの運営者のプライバシーポリシーが適用されます。</p>
+    </section>
+
+    <section id="third-party">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <ul>
+        <li>当方は、法令に基づく場合を除き、利用者の同意なく個人情報を第三者に提供しません。</li>
+        <li>分析と広告の配信には、前記「6. 外部送信・第三者サービス」のGoogleのサービスを利用しています。これらのサービスは、Googleのプライバシーポリシーに基づいて情報を処理します。</li>
+        <li><strong>外国にある第三者</strong>：Firebase Analytics および Google Mobile Ads による情報は、アメリカ合衆国のGoogleに送信される場合があります。アメリカ合衆国の個人情報保護制度については、<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">個人情報保護委員会の外国制度調査ページ</a>をご確認ください。事業者の措置は、前記6のGoogleのプライバシーポリシーをご確認ください。</li>
+        <li>お問い合わせフォームの送信先（Tally B.V.）はベルギー（EU）に所在し、EU の一般データ保護規則（GDPR）の適用を受けます。</li>
+      </ul>
+    </section>
+
+    <section id="tracking">
+      <h2>8. トラッキング・広告</h2>
+      <ul>
+        <li>iOSのトラッキングの許可を得た場合に限り、Google Mobile Ads SDKが広告識別子を利用し、関連性の高い広告（パーソナライズ広告）を表示する場合があります。</li>
+        <li>トラッキングを許可しなかった場合は、広告識別子は利用されません。広告は表示されますが、関連性の高い広告は表示されません。</li>
+        <li>当方が、広告目的で利用者の情報を他社へ提供することはありません。</li>
+        <li>本バージョンには、EEA（欧州経済領域）・英国等で必要となる同意管理（UMP）の画面は組み込んでいません。</li>
+      </ul>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリにアプリ内課金、有料機能、サブスクリプションはありません。決済は行わず、クレジットカード等の決済情報を取得することもありません。特定商取引法に基づく表記、利用規約の購入条件は該当しません。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li><strong>企業を削除したとき</strong>：その企業の選考ステップ、同期した予定、マイページのIDとパスワード（Keychain）が削除されます。</li>
+        <li><strong>「設定」→「データ管理」→「すべてのデータを削除」</strong>：登録した企業、選考ステップ、業界設定が削除され、同期した予定とKeychainのIDとパスワードも削除されます。業界設定は初期状態に戻ります。この操作は取り消せません。</li>
+        <li><strong>アプリを削除したとき</strong>：アプリ内に保存されたデータは削除されます。ただし、Keychainに保存されたマイページのIDとパスワード、およびカレンダーに作成された予定は、端末に残る場合があります。アプリを削除する前に、「すべてのデータを削除」を実行してください。</li>
+        <li><strong>外部サービス</strong>：Firebase Analytics および Google Mobile Ads の保存期間は、各社の規定に従います。本アプリから、これらの送信済みデータを削除する機能はありません。</li>
+        <li>当方はアカウントやクラウド上のデータを保有していないため、アカウントの削除手続きはありません。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <ul>
+        <li><strong>組織的・人的</strong>：本アプリは個人が開発・運営しており、取り扱いは開発者本人のみが行います。</li>
+        <li><strong>物理的</strong>：当方は利用者の入力内容を保有していません。情報は利用者の端末内で管理されます。</li>
+        <li><strong>技術的</strong>：マイページのパスワードはKeychainに保存し、表示・コピーの前に端末の本人確認を行います。パスワードのコピーは、他の端末とクリップボードを共有せず、約60秒で消去されるように設定しています。分析の記録には、企業名、メモ、IDとパスワード、ご自身で入力した名称を含めません（バージョン1.2以降）。</li>
+        <li><strong>外的環境</strong>：分析と広告に関する情報はGoogle（アメリカ合衆国）に送信される場合があります。Googleの安全管理の体制は、前記6のGoogleのプライバシーポリシーをご確認ください。</li>
+      </ul>
+    </section>
+
+    <section id="disclosure">
+      <h2>12. 開示等の請求</h2>
+      <p>利用目的の通知、開示、訂正・追加・削除、利用停止・消去、第三者提供の停止は、下記のお問い合わせ先へメールでご請求いただけます。本人確認の上で、遅滞なく対応します。手数料は無料です。</p>
+      <p>当方が保有する情報は、お問い合わせの際に送信された情報に限られます。企業、選考、メモ、マイページのIDとパスワードは端末内にのみ保存されており、当方は保有していません。これらは、本アプリ内で確認、修正、削除ができます。分析・広告に関する情報は、前記6の各社への請求をご検討ください。第三者提供は行っていないため、第三者提供の記録はありません。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>18歳未満の方が本アプリを利用する場合は、保護者の方の同意を得たうえでご利用ください。本アプリは13歳未満の子どもを対象としていません。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. ポリシーの変更</h2>
+      <p>本ポリシーを改定する場合は、このページに掲載し、冒頭の「最終改定日」を更新します。重要な変更は、App Storeの更新情報などでお知らせします。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li>事業者名：kizuna yoshihara</li>
+        <li>住所：請求があった場合に遅滞なく開示します</li>
+        <li>メールアドレス：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+        <li>本アプリ内の「設定」→「お問い合わせ」からも連絡いただけます。</li>
+      </ul>
+    </section>
+
+    <p class="meta">制定日：2026年3月26日　最終改定日：2026年12月14日</p>
+  </main>
+</body>
+</html>

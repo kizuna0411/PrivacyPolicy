@@ -1,1 +1,295 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KasaCat | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>KasaCat</h1><p>最終更新日：2026年7月31日</p><h2>取得・利用する情報</h2><p>現在地または利用者が検索・登録した地点、通知時刻・設定を、天気予報の表示とローカル通知の予約のため端末内で扱います。現在地は許可時のみ取得します。</p><h2>外部サービス</h2><p>天気取得にはApple WeatherKit、地図・地点検索にはMapKitを利用します。広告・行動分析・アカウント機能は利用しません。お問い合わせは <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KasaCat（傘がわかる猫の天気予報）のプライバシーポリシーです。">
+  <title>KasaCat | プライバシーポリシー</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>KasaCat プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年10月13日　最終改定日：2026年12月14日</p>
+    <p>KasaCat（App Store表示名：KasaCat - 傘がわかる猫の天気予報）は、kizuna yoshihara（以下「開発者」）が提供するiOSアプリです。本ポリシーは、本アプリがどのような情報を扱うか、どこへ送信するかを説明するものです。本ポリシーは App Store 版 1.1.1 の内容に基づいています。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#data">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#third-party">外部送信・第三者サービス</a></li>
+        <li><a href="#provision">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#tracking">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#request">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">ポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本ポリシーは、iOS アプリ「KasaCat」（App Store表示名：KasaCat - 傘がわかる猫の天気予報、英語名：KasaCat: Umbrella Weather Cat）および同アプリのウィジェットに適用されます。</p>
+      <p>事業者：kizuna yoshihara</p>
+    </section>
+
+    <section id="data">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリが扱う情報は次のとおりです。お問い合わせ内容を除き、開発者のサーバーには送信されず、端末内に保存されます。外部へ送信される場合は「6. 外部送信・第三者サービス」に記載します。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">具体的な項目</th>
+              <th scope="col">取得方法・タイミング</th>
+              <th scope="col">保存場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>現在地</td>
+              <td>現在地の緯度・経度、現在地の地名（市区町村名）</td>
+              <td>位置情報の許可後、現在地の天気を取得するとき</td>
+              <td>端末内（設定データ、ウィジェット表示データ）</td>
+            </tr>
+            <tr>
+              <td>指定した地点</td>
+              <td>利用者が地点設定で選んだ地点の名称、緯度・経度</td>
+              <td>地点設定画面で地点を検索・選択したとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>地点検索の入力</td>
+              <td>地点検索欄に入力した文字列</td>
+              <td>地点を検索するとき（入力のたびに検索候補を取得します）</td>
+              <td>保存しません（「6. 外部送信・第三者サービス」の Apple MapKit に送信されます）</td>
+            </tr>
+            <tr>
+              <td>通知設定</td>
+              <td>通知のモード、通知時刻</td>
+              <td>通知設定を変更したとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>表示設定</td>
+              <td>表示言語、気温の単位</td>
+              <td>表示設定を変更したとき、または端末の設定から初期値を決めたとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>天気・判定結果</td>
+              <td>取得した天気データ、ねこ傘指数の判定結果、最終取得時刻（キャッシュ）、ウィジェットに表示する内容</td>
+              <td>天気を取得したとき</td>
+              <td>端末内（アプリとウィジェットで共有する領域を含む）</td>
+            </tr>
+            <tr>
+              <td>アプリ内の利用記録</td>
+              <td>天気を表示した日（日付のみ）、猫をなでた回数、評価をお願いする画面を表示した日と版番号</td>
+              <td>アプリを利用したとき</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>お問い合わせ内容</td>
+              <td>お問い合わせフォームに入力された内容（フォームの項目に応じて、お名前、メールアドレス、お問い合わせ本文など）</td>
+              <td>利用者がお問い合わせフォームから送信したとき</td>
+              <td>開発者が受け取った後はメールで管理します。送信先は「6. 外部送信・第三者サービス」に記載します。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>取得しない情報</strong>：本アプリは、氏名、住所、電話番号、連絡先、写真、カメラ・マイクの情報、広告識別子（IDFA）、アカウント情報、クレジットカード等の決済情報、利用状況の解析データ、クラッシュ情報を、アプリとして取得・送信しません。アプリ内課金もありません。</p>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <ul>
+        <li>現在地または指定した地点の天気と、傘が必要かどうかの判定（ねこ傘指数）を表示するため</li>
+        <li>設定した時刻に、傘が必要かどうかをローカル通知でお知らせするため</li>
+        <li>ホーム画面・ロック画面のウィジェットに天気情報を表示するため</li>
+        <li>天気データの取得回数を抑え、前回取得した情報を表示するため（キャッシュ）</li>
+        <li>地点の検索候補と地名を表示するため</li>
+        <li>評価をお願いする画面を表示しすぎないようにするため</li>
+        <li>お問い合わせに回答するため</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">権限</th>
+              <th scope="col">使う場面</th>
+              <th scope="col">許可しない場合の挙動</th>
+              <th scope="col">撤回方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>位置情報（使用中のみ）</td>
+              <td>現在地の天気を取得するとき</td>
+              <td>現在地の天気は表示されません。地点設定で地点を指定すれば、天気を表示できます。</td>
+              <td>iOSの「設定」＞「プライバシーとセキュリティ」＞「位置情報サービス」＞「KasaCat」から変更できます。</td>
+            </tr>
+            <tr>
+              <td>通知</td>
+              <td>設定した時刻に、傘が必要かどうかをお知らせするとき</td>
+              <td>通知は届きません。アプリ内では天気を確認できます。</td>
+              <td>iOSの「設定」＞「通知」＞「KasaCat」から変更できます。アプリ内の通知設定からも通知をオフにできます。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>本アプリは、iOS の「Appのバックグラウンド更新」を利用して、アプリを開いていないときにも天気を更新することがあります。「設定」＞「一般」＞「Appのバックグラウンド更新」から、本アプリの設定を変更できます。</p>
+      <p>本アプリは、App Tracking Transparency（ATT）によるトラッキングの許可を求めません。カメラ、マイク、連絡先、写真、Face ID の権限は使用しません。</p>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <ul>
+        <li><strong>端末内</strong>：地点設定、通知設定、表示設定、天気のキャッシュ、ウィジェット表示データ、アプリ内の利用記録は、お使いの端末内にのみ保存します。</li>
+        <li><strong>iCloud</strong>：本アプリはiCloud への保存や同期を行いません。</li>
+        <li><strong>開発者のサーバー</strong>：本アプリは、開発者が運営するサーバーへ利用者の情報を送信しません。送信するのは「6. 外部送信・第三者サービス」に記載のものだけです。</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは、次の外部サービスと通信します。各サービスの送信先と送信内容は次のとおりです。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">送信先（事業者）</th>
+              <th scope="col">サービス名</th>
+              <th scope="col">送信される情報</th>
+              <th scope="col">利用目的</th>
+              <th scope="col">送信先のプライバシーポリシー</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Apple Inc.（米国）</td>
+              <td>WeatherKit（天気データ）</td>
+              <td>現在地または指定地点の緯度・経度。通信に伴い、利用者のIPアドレス等が送信されます。</td>
+              <td>天気・降水予報の取得</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（米国）</td>
+              <td>WeatherKit 帰属表示（データ提供元の表示）</td>
+              <td>データ提供元の情報と表示用の画像・ページの読み込みに伴う通信（IPアドレス等）</td>
+              <td>Apple Weather の表示義務に従うため</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（米国）</td>
+              <td>MapKit（地点検索、地名の取得）</td>
+              <td>地点検索欄に入力した文字列、地名を取得するための緯度・経度</td>
+              <td>地点の検索候補の表示、現在地の地名の表示</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></td>
+            </tr>
+            <tr>
+              <td>Tally BV（ベルギー）</td>
+              <td>Tally（お問い合わせフォーム）</td>
+              <td>フォームに入力した内容。フォームを開いたときのブラウザの通信情報（IPアドレス等）を含みます。</td>
+              <td>お問い合わせへの回答</td>
+              <td><a href="https://tally.so/help/privacy-policy" rel="noopener noreferrer">Tally プライバシーポリシー</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>お問い合わせフォームは、アプリ内のブラウザ画面で開きます。フォームは任意の利用です。フォームを使わない場合、Tally BV に情報は送信されません。</p>
+      <p>本アプリは、広告ネットワーク、解析ツール（アクセス解析、クラッシュ分析を含む）、SNS の機能、決済を提供する事業者とは通信しません。</p>
+      <p><strong>オプトアウト（送信の停止）</strong>：位置情報の権限を取り消すと、現在地の座標は Apple に送信されなくなります。地点を指定して天気を表示する場合は、指定した地点の座標が WeatherKit に送信されます。通知をオフにすると、通知に関する情報の利用は行われません。お問い合わせは任意です。</p>
+    </section>
+
+    <section id="provision">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <p>法令に基づく場合を除き、取得した情報を本人の同意なく第三者に提供することはありません。</p>
+      <p>「6. 外部送信・第三者サービス」の Apple Inc. は米国、Tally BV はベルギーに所在する事業者です。外国にある第三者へ情報が送信されるため、次のとおり説明します。</p>
+      <ul>
+        <li>外国の制度：個人情報保護委員会「外国における個人情報の保護に関する制度等の調査」（<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku</a>）をご参照ください。</li>
+        <li>事業者の措置：各事業者が公表しているプライバシーポリシー（上記「6.」の表を参照）に従って取り扱われます。</li>
+      </ul>
+      <p>開発者は、お問い合わせへの対応に必要な範囲で、お問い合わせフォームの運用に Tally BV のサービスを利用しています。</p>
+    </section>
+
+    <section id="tracking">
+      <h2>8. トラッキング・広告</h2>
+      <p>本アプリは、トラッキングを行いません。広告を表示せず、広告識別子（IDFA）を取得せず、App Tracking Transparency の許可を求めません。</p>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリは無料で利用でき、アプリ内課金はありません。そのため、特定商取引法に基づく表記は設けていません。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li><strong>端末内のデータ</strong>：本アプリをアンインストールすると、端末内に保存されたデータ（地点設定、通知設定、天気のキャッシュ、ウィジェット表示データ、アプリ内の利用記録）は削除されます。アプリ内から個別に削除する機能はありません。地点や通知の設定は、設定画面で変更できます。</li>
+        <li><strong>アカウント・クラウド</strong>：本アプリはアカウント機能を持たず、開発者のサーバーにデータを保存しません。</li>
+        <li><strong>お問い合わせ内容</strong>：開発者がメールで受け取った内容は、お問い合わせへの対応に必要な期間保管し、不要になった時点で削除します。</li>
+        <li><strong>外部サービス側</strong>：Apple、Tally BV における保存期間は、各社の規定に従います。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <p>開発者は個人で本アプリを開発・運営しています。取り扱いは次のとおりです。</p>
+      <ul>
+        <li><strong>組織的</strong>：取り扱いの担当者は開発者本人のみです。</li>
+        <li><strong>人的</strong>：情報の取り扱いは開発者本人が行います。</li>
+        <li><strong>物理的</strong>：開発に使用する端末と開発者アカウントを、開発者本人が管理します。</li>
+        <li><strong>技術的</strong>：本アプリは、情報を端末内のアプリ領域に保存し、外部との通信は HTTPS で行います。開発者のサーバーは使用しません。</li>
+        <li><strong>外的環境</strong>：外国にある事業者（Apple Inc.、Tally BV）が取り扱う情報は、「7.」に記載の各事業者のプライバシーポリシーに従って管理されます。</li>
+      </ul>
+    </section>
+
+    <section id="request">
+      <h2>12. 開示等の請求</h2>
+      <p>開発者が保有する個人情報（お問い合わせ内容など）について、次の請求を受け付けます。</p>
+      <ul>
+        <li>利用目的の通知、開示（第三者提供の記録を含みます）</li>
+        <li>訂正、追加、削除</li>
+        <li>利用の停止、消去</li>
+        <li>第三者提供の停止</li>
+      </ul>
+      <p>請求は、下記のメールアドレスにご連絡ください。ご本人であることを確認したうえで、遅滞なく対応します。請求に手数料はかかりません。</p>
+      <p>本アプリの位置情報、設定、天気データなどは端末内にのみ保存されるため、開発者はこれらの情報を保有していません。これらの情報は、アプリの設定画面で変更でき、アプリをアンインストールすると削除されます。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>未成年者が本アプリを利用する場合は、保護者の同意を得たうえでご利用ください。本アプリは、13歳未満の子どもを主な対象としていません。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. ポリシーの変更</h2>
+      <p>本ポリシーの内容を変更する場合は、このページに掲載し、最終改定日を更新します。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li>事業者名：kizuna yoshihara</li>
+        <li>住所：請求があった場合に遅滞なく開示します。</li>
+        <li>メールアドレス：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+        <li>お問い合わせフォーム：<a href="https://tally.so/r/D4yYo5" rel="noopener noreferrer">https://tally.so/r/D4yYo5</a>（アプリ内の「お問い合わせ」からも開けます）</li>
+      </ul>
+    </section>
+
+    <p class="meta">制定日：2026年10月13日　最終改定日：2026年12月14日</p>
+  </main>
+</body>
+</html>

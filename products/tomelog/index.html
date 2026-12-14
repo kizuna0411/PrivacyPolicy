@@ -1,1 +1,279 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TomeLog | プライバシーポリシー</title><link rel="stylesheet" href="../../css/style.css"></head><body><main class="container"><h1>TomeLog</h1><p>最終更新日：2026年7月31日</p><h2>取得・利用する情報</h2><p>駐車位置、任意に選択した写真、メモ、通知設定を、車の位置の保存・案内のため端末内に保存します。現在地は保存・案内時、写真は利用者が選択した場合のみ取得します。</p><h2>外部サービス</h2><p>地図表示にはMapKitを利用します。広告、アカウント、第三者分析、クラウド同期は現行実装では利用しません。お問い合わせは <a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a> へご連絡ください。</p></main></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TomeLog - 駐車位置記録アプリのプライバシーポリシーです。">
+  <title>TomeLog | プライバシーポリシー</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>TomeLog プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年6月3日　最終改定日：2026年12月14日</p>
+    <p>本ポリシーは、「TomeLog - 駐車位置記録アプリ」（以下「本アプリ」）が、利用者の情報をどのように扱うかを説明するものです。本アプリは、駐車位置を保存し、車までの地図・方向・距離を表示するためのアプリです。</p>
+
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#scope">はじめに・適用範囲</a></li>
+        <li><a href="#collect">取得する情報</a></li>
+        <li><a href="#purpose">利用目的</a></li>
+        <li><a href="#permissions">端末の権限</a></li>
+        <li><a href="#storage">データの保存場所・送信</a></li>
+        <li><a href="#third-party">外部送信・第三者サービス</a></li>
+        <li><a href="#provision">第三者提供・委託・外国にある第三者</a></li>
+        <li><a href="#tracking">トラッキング・広告</a></li>
+        <li><a href="#purchase">アプリ内課金</a></li>
+        <li><a href="#retention">保存期間・削除</a></li>
+        <li><a href="#security">安全管理措置</a></li>
+        <li><a href="#request">開示等の請求</a></li>
+        <li><a href="#minors">未成年者の利用</a></li>
+        <li><a href="#changes">ポリシーの変更</a></li>
+        <li><a href="#contact">お問い合わせ・苦情窓口</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. はじめに・適用範囲</h2>
+      <p>本ポリシーは、次のアプリに適用します。</p>
+      <ul>
+        <li>アプリ名：TomeLog - 駐車位置記録アプリ（端末のホーム画面では「とめログ」と表示されます）</li>
+        <li>バンドル ID：com.kizuna0411.TomeLog</li>
+        <li>対象：iOS 向けアプリ（バージョン 1.0 以降）。本アプリにはウィジェット、Apple Watch 対応、その他の拡張機能はありません。</li>
+        <li>事業者：kizuna yoshihara</li>
+      </ul>
+    </section>
+
+    <section id="collect">
+      <h2>2. 取得する情報</h2>
+      <p>本アプリが扱う情報は次のとおりです。いずれも端末内で処理し、保存します。開発者のサーバーへは送信しません。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">具体的な項目</th>
+              <th scope="col">取得方法・タイミング</th>
+              <th scope="col">保存場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>現在地</td>
+              <td>緯度・経度・測位精度</td>
+              <td>位置情報の権限を許可している場合に測位します。「ここに停めた」を押したときに、その時点の位置を駐車位置として保存します。</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>住所</td>
+              <td>駐車位置の座標から得られる地名・住所</td>
+              <td>駐車位置の保存時に、Apple の住所変換機能で取得します。取得に失敗しても駐車位置は保存されます。</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>駐車情報（入力）</td>
+              <td>駐車場名、車室番号、メモ</td>
+              <td>利用者が任意に入力した場合のみ保存します。</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>写真</td>
+              <td>利用者が選択した写真（JPEG 形式に変換して保存）</td>
+              <td>利用者が iOS の写真選択画面で選んだ画像のみを取得します。写真へのアクセス権限は要求しません。</td>
+              <td>端末内（アプリのデータ領域）</td>
+            </tr>
+            <tr>
+              <td>日時・状態</td>
+              <td>駐車を開始した日時、出庫した日時、駐車中・出庫済みの状態</td>
+              <td>「ここに停めた」「出庫」の操作時に記録します。</td>
+              <td>端末内</td>
+            </tr>
+            <tr>
+              <td>設定</td>
+              <td>写真の画質、距離の単位、触覚フィードバック、表示テーマ、表示言語、初回案内の完了状態</td>
+              <td>設定画面で変更したときに保存します。</td>
+              <td>端末内</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>取得しない情報</h3>
+      <p>本アプリは、次の情報を取得しません。</p>
+      <ul>
+        <li>氏名、電話番号、メールアドレス、住所（利用者が手入力する欄はありません）</li>
+        <li>連絡先、カレンダー、写真ライブラリ全体、マイク、カメラ、ヘルスケアのデータ</li>
+        <li>クレジットカード番号などの決済情報（決済は行いません）</li>
+        <li>広告識別子（IDFA・IDFV）</li>
+        <li>利用状況の解析データ、クラッシュ報告などの診断情報</li>
+        <li>アカウント情報（アカウント機能はありません）</li>
+      </ul>
+    </section>
+
+    <section id="purpose">
+      <h2>3. 利用目的</h2>
+      <p>取得した情報は、次の目的にのみ利用します。</p>
+      <ul>
+        <li>駐車位置の保存、および車までの地図・方向・距離の表示</li>
+        <li>駐車場名、車室番号、メモ、写真、住所による駐車位置の確認</li>
+        <li>駐車履歴の表示と、利用者による履歴の削除</li>
+        <li>写真画質などの設定の保持</li>
+        <li>お問い合わせへの対応</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>4. 端末の権限</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">権限</th>
+              <th scope="col">使う場面</th>
+              <th scope="col">許可しない場合の挙動</th>
+              <th scope="col">撤回方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>位置情報（使用中のみ）</td>
+              <td>駐車位置の保存、地図・方向・距離の表示、コンパス表示</td>
+              <td>駐車位置を保存できません。保存しようとすると、位置情報が必要である旨のメッセージを表示します。地図・方向表示は利用できません。</td>
+              <td>iOS の「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「TomeLog」で変更できます。</td>
+            </tr>
+            <tr>
+              <td>写真（選択した画像のみ）</td>
+              <td>駐車位置に添付する写真の選択</td>
+              <td>写真を添付できません。ほかの機能には影響しません。写真へのアクセス権限は要求しません。</td>
+              <td>権限は要求しないため、撤回の操作はありません。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>通知、カメラ、マイク、連絡先、写真ライブラリ全体へのアクセスは要求しません。</p>
+    </section>
+
+    <section id="storage">
+      <h2>5. データの保存場所・送信</h2>
+      <ul>
+        <li>駐車記録（位置、住所、駐車場名、車室番号、メモ、日時）は、端末内のデータベースに保存します。</li>
+        <li>写真は、端末内のアプリ専用の保存領域に保存します。</li>
+        <li>設定は、端末内の設定データとして保存します。</li>
+        <li>iCloud 同期、クラウドサーバー、アカウント機能は利用しません。開発者のサーバーへ利用者のデータを送信することはありません。</li>
+        <li>iOS のバックアップ機能（iCloud バックアップ、パソコンへのバックアップ）を有効にしている場合、アプリのデータが端末のバックアップに含まれることがあります。</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>6. 外部送信・第三者サービス</h2>
+      <p>本アプリは、次の Apple のサービスを利用します。いずれも開発者は通信内容を受け取りません。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">送信先・サービス</th>
+              <th scope="col">送信される情報</th>
+              <th scope="col">利用目的</th>
+              <th scope="col">オプトアウト方法</th>
+              <th scope="col">送信先のプライバシーポリシー</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Apple Inc.（MapKit：地図表示）</td>
+              <td>地図の表示に必要な通信情報（IP アドレス等）</td>
+              <td>地図の表示</td>
+              <td>地図画面を開かないことで送信されません。</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（MapKit：徒歩ルート）</td>
+              <td>現在地と駐車位置の座標</td>
+              <td>車までの徒歩経路の表示</td>
+              <td>位置情報の権限を与えないか、地図のルート表示を使わないことで送信されません。</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></td>
+            </tr>
+            <tr>
+              <td>Apple Inc.（CLGeocoder：住所変換）</td>
+              <td>駐車位置保存時の座標</td>
+              <td>駐車位置の住所の表示</td>
+              <td>住所の取得を止める設定はありません。位置情報の権限を与えないと、駐車位置を保存できず送信もされません。</td>
+              <td><a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>上記以外の外部サービス（広告、解析、クラッシュ報告、アカウント、クラウド同期など）は利用していません。</p>
+    </section>
+
+    <section id="provision">
+      <h2>7. 第三者提供・委託・外国にある第三者</h2>
+      <ul>
+        <li>法令に基づく場合を除き、利用者の情報を同意なく第三者に提供しません。</li>
+        <li>開発者は、情報の取り扱いを外部に委託していません。</li>
+        <li>上記 6 の Apple Inc. は米国に拠点を置く事業者です。地図の表示、経路の計算、住所の変換の処理に伴い、利用者の情報が米国にある Apple のサーバーへ送信されることがあります。米国の個人情報保護制度については、<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">個人情報保護委員会「外国制度の調査」</a>をご覧ください。Apple の措置については、<a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">Apple のプライバシーポリシー</a>をご覧ください。</li>
+      </ul>
+    </section>
+
+    <section id="tracking">
+      <h2>8. トラッキング・広告</h2>
+      <p>本アプリは、利用者を追跡するトラッキング、パーソナライズ広告、広告識別子の取得を行いません。App Tracking Transparency の許可も求めません。広告 SDK は組み込んでいません。</p>
+    </section>
+
+    <section id="purchase">
+      <h2>9. アプリ内課金</h2>
+      <p>本アプリには有料機能、サブスクリプション、アプリ内課金はありません。決済情報は扱いません。</p>
+    </section>
+
+    <section id="retention">
+      <h2>10. 保存期間・削除</h2>
+      <ul>
+        <li>駐車中の記録は、「出庫」の操作を行うと履歴に移ります。履歴に移った記録は、個別に削除できます。</li>
+        <li>履歴の個別削除：履歴の詳細画面で削除すると、その記録と添付写真が端末から削除されます。</li>
+        <li>履歴の一括削除：「設定」→「履歴データ」→「すべての履歴を削除」で、出庫済みの記録と添付写真がすべて削除されます。</li>
+        <li>写真の削除：写真の表示画面から、添付した写真を個別に削除できます。</li>
+        <li>アンインストール：本アプリを削除すると、端末内に保存された記録、写真、設定がアプリのデータとともに削除されます。</li>
+        <li>開発者は利用者のデータを保有していないため、開発者への依頼による削除は受け付けていません。住所の変換や地図の処理に関するデータの保存期間は、Apple の規定に従います。</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>11. 安全管理措置</h2>
+      <p>本アプリは、利用者のデータを端末内に保存し、開発者のサーバーへ送信しない構成としています。個人で運営しているため、次の措置を取ります。</p>
+      <ul>
+        <li>組織的：開発者が本ポリシーの内容と取り扱いを管理します。</li>
+        <li>人的：開発者は利用者のデータをアプリの外へ取り出す機能を設けていません。データの閲覧はアプリ内の画面に限ります。</li>
+        <li>物理的：開発者のサーバーに利用者のデータを保存しません。</li>
+        <li>技術的：データは iOS のアプリ専用の保存領域に保存され、ほかのアプリからは読み取れません。端末のパスコードや暗号化などの iOS の保護機能に従って保護されます。</li>
+        <li>外的環境：Apple の地図・住所変換サービスを利用します。Apple の安全管理の措置については、<a href="https://www.apple.com/jp/legal/privacy/" rel="noopener noreferrer">Apple のプライバシーポリシー</a>をご覧ください。</li>
+      </ul>
+    </section>
+
+    <section id="request">
+      <h2>12. 開示等の請求</h2>
+      <p>利用者は、開発者に対して、取得した情報の利用目的の通知、開示、訂正・追加・削除、利用の停止・消去、第三者提供の停止を請求できます。請求は下記のお問い合わせ窓口へメールでご連絡ください。本人確認を行ったうえで対応し、手数料は無料です。</p>
+      <p>ただし、本アプリの情報は端末内にのみ保存されており、開発者は保有していません。そのため、記録と写真は、アプリ内の画面で確認・削除できます（「10. 保存期間・削除」をご参照ください）。</p>
+    </section>
+
+    <section id="minors">
+      <h2>13. 未成年者の利用</h2>
+      <p>未成年者が本アプリを利用する場合は、保護者の同意のもとでご利用ください。本アプリは 13 歳未満の子どもを主な対象としていません。</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. ポリシーの変更</h2>
+      <p>本ポリシーは、法令の改正や機能の変更に応じて改定することがあります。改定した場合は、本ページに掲載し、最終改定日を更新します。利用者に重要な変更がある場合は、App Store のアプリ情報の更新や本ページで周知します。</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. お問い合わせ・苦情窓口</h2>
+      <ul>
+        <li>事業者名：kizuna yoshihara</li>
+        <li>住所：請求があった場合に遅滞なく開示します。</li>
+        <li>メールアドレス：<a href="mailto:kyoshihara0411@gmail.com">kyoshihara0411@gmail.com</a></li>
+      </ul>
+      <p>本ポリシーや個人情報の取り扱いに関するご質問、ご要望、苦情は、上記のメールアドレスまでご連絡ください。</p>
+    </section>
+  </main>
+</body>
+</html>
