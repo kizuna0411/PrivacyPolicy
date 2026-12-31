@@ -13,6 +13,7 @@ main{padding:28px 0 60px}h1{font-size:27px;line-height:1.4;margin:0 0 4px}h2{fon
 p,ul{margin:0 0 12px}ul{padding-left:1.3em}a{color:var(--blue)}.sub{color:var(--sub);font-size:14px}
 .scroll{overflow-x:auto;margin:0 0 14px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;line-height:1.7}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--navy);color:#fff}
 .go{display:inline-block;background:var(--go);color:#fff;font-weight:700;text-decoration:none;padding:12px 24px;margin:6px 0 14px}a:focus-visible{outline:3px solid #59b0ff;outline-offset:3px}
+@media (max-width:640px){h1{font-size:22px}thead{display:none}table{min-width:0}tr,td{display:block}tr+tr{margin-top:12px}td{border-top:0}td:first-child{background:var(--navy);color:#fff;font-weight:700}td[data-h]::before{content:attr(data-h);display:block;color:var(--sub);font-size:12px}}
 </style>
 </head>
 <body>
@@ -25,11 +26,11 @@ p,ul{margin:0 0 12px}ul{padding-left:1.3em}a{color:var(--blue)}.sub{color:var(--
 <h2>1. 取得する情報</h2>
 <p>本アプリにアカウント登録やログインはありません。氏名、住所、電話番号、連絡先、正確な位置情報、カメラやマイクの入力は取得しません。</p>
 <div class="scroll"><table><thead><tr><th scope="col">区分</th><th scope="col">内容</th><th scope="col">取得する時</th><th scope="col">保存場所</th></tr></thead><tbody>
-<tr><td>ゲームの記録</td><td>最高得点、最長距離、コイン、持っている装備、ミッションと「今日のコース」の進み具合、消音の設定</td><td>遊ぶたび</td><td>お使いの端末の中。iOSのバックアップに含まれることがあります</td></tr>
-<tr><td>広告に関する情報</td><td>広告識別子（IDFAはトラッキングを許可した場合のみ）、IPアドレス、端末の機種とOSのバージョン、IPアドレスから推定したおおよその地域、広告の表示とタップ</td><td>広告を読み込んだ時、表示した時</td><td>Google と Unity のサーバー</td></tr>
-<tr><td>利用状況</td><td>アプリごとに作られる識別子、端末とOSの情報、国と言語、滑走の結果（距離、得点、時間、場所など）、ミッションの達成、装備の入手、広告の視聴結果、レビューとシェアのボタンの利用</td><td>本アプリの利用中</td><td>Google（Firebase Analytics）のサーバー</td></tr>
-<tr><td>不具合の情報</td><td>本アプリが落ちた時やエラーが起きた時の状況、端末とOSの情報、インストールごとに作られる識別子</td><td>不具合が起きた後</td><td>Google（Firebase Crashlytics）のサーバー</td></tr>
-<tr><td>お問い合わせの内容</td><td>フォームに入力した内容。メールアドレスは、返信が必要な場合だけ入力してください</td><td>フォームを送信した時</td><td>Tally のサーバー</td></tr>
+<tr><td>ゲームの記録</td><td data-h="内容">最高得点、最長距離、コイン、持っている装備、ミッションと「今日のコース」の進み具合、消音の設定</td><td data-h="取得する時">遊ぶたび</td><td data-h="保存場所">お使いの端末の中。iOSのバックアップに含まれることがあります</td></tr>
+<tr><td>広告に関する情報</td><td data-h="内容">広告識別子（IDFAはトラッキングを許可した場合のみ）、IPアドレス、端末の機種とOSのバージョン、IPアドレスから推定したおおよその地域、広告の表示とタップ</td><td data-h="取得する時">広告を読み込んだ時、表示した時</td><td data-h="保存場所">Google と Unity のサーバー</td></tr>
+<tr><td>利用状況</td><td data-h="内容">アプリごとに作られる識別子、端末とOSの情報、国と言語、滑走の結果（距離、得点、時間、場所など）、ミッションの達成、装備の入手、広告の視聴結果、レビューとシェアのボタンの利用</td><td data-h="取得する時">本アプリの利用中</td><td data-h="保存場所">Google（Firebase Analytics）のサーバー</td></tr>
+<tr><td>不具合の情報</td><td data-h="内容">本アプリが落ちた時やエラーが起きた時の状況、端末とOSの情報、インストールごとに作られる識別子</td><td data-h="取得する時">不具合が起きた後</td><td data-h="保存場所">Google（Firebase Crashlytics）のサーバー</td></tr>
+<tr><td>お問い合わせの内容</td><td data-h="内容">フォームに入力した内容。メールアドレスは、返信が必要な場合だけ入力してください</td><td data-h="取得する時">フォームを送信した時</td><td data-h="保存場所">Tally のサーバー</td></tr>
 </tbody></table></div>
 
 <h2>2. 利用目的</h2>
@@ -38,10 +39,10 @@ p,ul{margin:0 0 12px}ul{padding-left:1.3em}a{color:var(--blue)}.sub{color:var(--
 <h2>3. 外部に送信される情報</h2>
 <p>本アプリは次のサービスを使用しています。各サービスには、下の表の情報が送信されます。</p>
 <div class="scroll"><table><thead><tr><th scope="col">送信先とサービス</th><th scope="col">送信される情報</th><th scope="col">目的</th><th scope="col">各社のポリシー</th></tr></thead><tbody>
-<tr><td>Google LLC（米国）<br>Google AdMob、User Messaging Platform</td><td>広告識別子（IDFAは許可した場合のみ）、IPアドレス、端末の情報、広告の表示とタップ、おおよその地域、不具合と動作の情報</td><td>広告の表示と測定、同意の管理</td><td><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></td></tr>
-<tr><td>Unity Technologies（米国）<br>Unity Ads（AdMobを通じて配信）</td><td>広告識別子（IDFAは許可した場合のみ）、IPアドレス、端末の情報、広告の表示とタップ</td><td>広告の表示と測定</td><td><a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></td></tr>
-<tr><td>Google LLC（米国）<br>Firebase Analytics、Firebase Crashlytics</td><td>「1. 取得する情報」の利用状況と不具合の情報</td><td>利用状況の把握、不具合の修正</td><td><a href="https://firebase.google.com/support/privacy?hl=ja">Firebase のプライバシーとセキュリティ</a></td></tr>
-<tr><td>Tally BV（ベルギー）<br>お問い合わせフォーム</td><td>フォームに入力した内容</td><td>お問い合わせの受付</td><td><a href="https://tally.so/help/privacy-policy">Tally Privacy Policy</a></td></tr>
+<tr><td>Google LLC（米国）<br>Google AdMob、User Messaging Platform</td><td data-h="送信される情報">広告識別子（IDFAは許可した場合のみ）、IPアドレス、端末の情報、広告の表示とタップ、おおよその地域、不具合と動作の情報</td><td data-h="目的">広告の表示と測定、同意の管理</td><td data-h="各社のポリシー"><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></td></tr>
+<tr><td>Unity Technologies（米国）<br>Unity Ads（AdMobを通じて配信）</td><td data-h="送信される情報">広告識別子（IDFAは許可した場合のみ）、IPアドレス、端末の情報、広告の表示とタップ</td><td data-h="目的">広告の表示と測定</td><td data-h="各社のポリシー"><a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></td></tr>
+<tr><td>Google LLC（米国）<br>Firebase Analytics、Firebase Crashlytics</td><td data-h="送信される情報">「1. 取得する情報」の利用状況と不具合の情報</td><td data-h="目的">利用状況の把握、不具合の修正</td><td data-h="各社のポリシー"><a href="https://firebase.google.com/support/privacy?hl=ja">Firebase のプライバシーとセキュリティ</a></td></tr>
+<tr><td>Tally BV（ベルギー）<br>お問い合わせフォーム</td><td data-h="送信される情報">フォームに入力した内容</td><td data-h="目的">お問い合わせの受付</td><td data-h="各社のポリシー"><a href="https://tally.so/help/privacy-policy">Tally Privacy Policy</a></td></tr>
 </tbody></table></div>
 <p>法令に基づく場合を除き、上記以外の第三者に情報を提供することはなく、販売もしません。</p>
 
